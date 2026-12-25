@@ -26,6 +26,7 @@ function start() {
   for (const b of translationButtons) b.ariaPressed = String(b.dataset.translation === translation);
   $("test").hidden = false;
   $("results").hidden = true;
+  $("restart-hint").hidden = false;
   render();
 }
 
@@ -33,7 +34,6 @@ function render() {
   letters.forEach((span, i) => {
     span.className = i >= test.typed.length ? "" : test.isCorrect(i) ? "correct" : "wrong";
   });
-  caret.classList.toggle("idle", !test.started);
   moveCaret();
   renderLive();
 }
@@ -66,6 +66,11 @@ function showResults() {
   $("new-best").hidden = stats.wpm <= previousBest;
   $("test").hidden = true;
   $("results").hidden = false;
+
+  if (mode === "daily") {
+    localStorage.setItem("dailyDone", verse.ref);
+    $("restart-hint").hidden = true; // Tab moves on to a random verse from here
+  }
 }
 
 function nextRandom() {
@@ -108,7 +113,8 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Tab" && !e.shiftKey && !e.ctrlKey && !e.altKey) {
     e.preventDefault();
     dropFocus();
-    start();
+    if (mode === "daily" && test.finished) nextRandom();
+    else start();
   } else if (e.key === "Enter") {
     e.preventDefault();
     if (!e.repeat) nextRandom();
@@ -131,4 +137,6 @@ setInterval(() => {
   if (test.started && !test.finished) renderLive();
 }, 250);
 
-start();
+// Once today's verse is done, later visits open on a random one.
+if (localStorage.getItem("dailyDone") === verse.ref) nextRandom();
+else start();
