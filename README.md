@@ -1,6 +1,6 @@
 # verse-type
 
-A small typing test for the Bible: a verse of the day, random popular verses, or the whole text from any book, chapter and verse. It has the KJV, the World English Bible and Luther 1912, all public domain.
+A small typing test for the Bible: a verse of the day, random popular verses, or the whole text from any book, chapter and verse (or an exact range like `John 3:16-18`). It has the KJV, the World English Bible and Luther 1912, all public domain.
 
 Best score, reading position and typed verses are kept in the browser's localStorage. There is no backend.
 

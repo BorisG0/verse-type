@@ -100,7 +100,8 @@ main { display: grid; align-items: center; padding-block: 2rem; }
 .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.4rem; }
 .books button { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; text-align: left; }
 .books small { color: var(--text); opacity: 0.8; }
-.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); gap: 0.4rem; }
+#choices p { margin-top: 1rem; font-size: 0.85rem; }
+.numbers { user-select: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(3.25rem, 1fr)); gap: 0.4rem; }
 
 #results { text-align: center; }
 #results dl { display: flex; flex-wrap: wrap; justify-content: center; align-items: end; gap: 1.5rem 3rem; margin-block: 1.5rem; }

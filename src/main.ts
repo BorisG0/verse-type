@@ -26,6 +26,7 @@ let translation = TRANSLATIONS.find((t) => t === localStorage.getItem("translati
 let mode: Mode = "daily";
 let verse: Verse = verseOfTheDay(); // the current one, or the last one while reading
 let range: Range;
+let reading: Position | null = null; // what was asked for in read mode
 let test: TypingTest;
 let letters: HTMLSpanElement[] = [];
 let latestStart = 0;
@@ -120,9 +121,10 @@ const startDaily = () => startVerse("daily", verseOfTheDay());
 const startRandom = () => startVerse("random", randomVerse(verse));
 
 /** Reads on from a position. The book may have to load first, and the current passage stays until it has. */
-async function startReading(position: Position, nextTranslation = translation) {
+async function startReading(wanted: Position, nextTranslation = translation) {
   const request = ++latestStart;
-  const { book, chapter, verse: first } = clamp(position, nextTranslation);
+  const target = clamp(wanted, nextTranslation);
+  const { book, chapter, verse } = target;
   let chapters: string[][];
   try {
     chapters = await loadBook(book, nextTranslation);
@@ -137,9 +139,10 @@ async function startReading(position: Position, nextTranslation = translation) {
   mode = "read";
   translation = nextTranslation;
   localStorage.setItem("mode", mode);
-  savePosition({ book, chapter, verse: first });
-  const { end, text } = passageFrom(chapters[chapter - 1]!, first);
-  start({ book, chapter, start: first, end }, text);
+  reading = target;
+  savePosition(target);
+  const { end, text } = passageFrom(chapters[chapter - 1]!, verse, target.end);
+  start({ book, chapter, start: verse, end }, text);
 }
 
 function savePosition(position: Position) {
@@ -160,11 +163,11 @@ function next() {
 }
 
 function setTranslation(nextTranslation: Translation) {
-  if (mode === "read") {
-    startReading({ book: range.book, chapter: range.chapter, verse: range.start }, nextTranslation);
+  if (mode === "read" && reading) {
+    startReading(reading, nextTranslation);
   } else {
     translation = nextTranslation;
-    startVerse(mode, verse);
+    startVerse(mode === "daily" ? "daily" : "random", verse);
   }
 }
 

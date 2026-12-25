@@ -1,4 +1,14 @@
-import { type Book, bookName, books, type Position, search, type Translation } from "./bible";
+import {
+  type Book,
+  bookName,
+  books,
+  formatReference,
+  loadBook,
+  passageFrom,
+  type Position,
+  search,
+  type Translation,
+} from "./bible";
 import type { Progress } from "./progress";
 
 const NEW_TESTAMENT = books.findIndex((b) => b.id === "MAT");
@@ -22,20 +32,22 @@ export function createPicker(dialog: HTMLDialogElement, progress: Progress, onPi
 
   /** What the search text points to so far. `valid` is false for chapters and verses that don't exist. */
   function selection() {
-    const { matches, chapter, verse } = search(input.value);
+    const { matches, chapter, verse, end } = search(input.value);
     const book = matches.length === 1 || chapter !== undefined ? matches[0] : undefined;
     const verseCount = book?.verses[translation][(chapter ?? 1) - 1] ?? 0;
+    const start = verse ?? 1;
     return {
       matches,
       book,
       chapter: verseCount ? chapter : undefined,
       verse,
-      valid: (verse ?? 1) >= 1 && (verse ?? 1) <= verseCount,
+      end,
+      valid: start >= 1 && start <= (end ?? start) && (end ?? start) <= verseCount,
     };
   }
 
   function render() {
-    const { matches, book, chapter, verse } = selection();
+    const { matches, book, chapter } = selection();
     content.replaceChildren();
     if (!matches.length) content.append("No book found");
     else if (!book) {
@@ -47,14 +59,75 @@ export function createPicker(dialog: HTMLDialogElement, progress: Progress, onPi
       const chapters = book.verses[translation].map((_, i) => chapterButton(book, i + 1));
       content.append(section(bookName(book, translation), chapters, "numbers"));
     } else {
-      const verses = Array.from({ length: book.verses[translation][chapter - 1]! }, (_, i) => {
-        const button = choice(String(i + 1), () => pick({ book: book.id, chapter, verse: i + 1 }));
-        button.classList.toggle("done", progress.hasVerse(translation, book.id, chapter, i + 1));
-        button.classList.toggle("chosen", i + 1 === verse);
-        return button;
-      });
-      content.append(section(`${bookName(book, translation)} ${chapter}, start at verse`, verses, "numbers"));
+      content.append(verseSection(book, chapter));
     }
+  }
+
+  /** The verses of a chapter. Outlines the ones that would be loaded for the pointed at, dragged or typed verse. */
+  function verseSection(book: Book, chapter: number) {
+    let verses: string[] | undefined; // the chapter's text, needed to know how far a passage goes
+    let pointed: number | undefined;
+    let dragStart: number | undefined;
+
+    const buttons = Array.from({ length: book.verses[translation][chapter - 1]! }, (_, i) => {
+      const verse = i + 1;
+      const button = choice(String(verse), () => pick({ book: book.id, chapter, verse }));
+      button.classList.toggle("done", progress.hasVerse(translation, book.id, chapter, verse));
+      const point = () => {
+        pointed = verse;
+        preview();
+      };
+      button.addEventListener("pointerenter", point);
+      button.addEventListener("focus", point);
+      button.addEventListener("pointerdown", (e) => {
+        if (e.button === 0) dragStart = verse;
+      });
+      return button;
+    });
+    const element = section("", buttons, "numbers");
+    const heading = element.querySelector("h2")!;
+    const grid = element.querySelector<HTMLElement>(".numbers")!;
+    const hint = document.createElement("p");
+    hint.textContent = "Click a verse to start there. Drag, or type 3-5, for exactly those verses.";
+    element.append(hint);
+
+    function dragged() {
+      if (dragStart === undefined || pointed === undefined || pointed === dragStart) return undefined;
+      return { verse: Math.min(dragStart, pointed), end: Math.max(dragStart, pointed) };
+    }
+
+    function preview() {
+      const typed = selection();
+      const { verse, end } =
+        dragged() ?? (pointed ? { verse: pointed } : typed.valid ? { verse: typed.verse ?? 1, end: typed.end } : {});
+      const last = verse && verses ? passageFrom(verses, verse, end).end : (end ?? verse);
+      buttons.forEach((b, i) => b.classList.toggle("chosen", Boolean(verse && last && i + 1 >= verse && i + 1 <= last)));
+      heading.textContent =
+        verse && last
+          ? formatReference({ book: book.id, chapter, start: verse, end: last }, translation)
+          : `${bookName(book, translation)} ${chapter}`;
+    }
+
+    grid.addEventListener("pointerup", () => {
+      const range = dragged();
+      dragStart = undefined;
+      if (range) pick({ book: book.id, chapter, ...range });
+    });
+    grid.addEventListener("pointerleave", () => {
+      dragStart = pointed = undefined;
+      preview();
+    });
+
+    preview();
+    // If this fails, only the outline is shorter. Picking a verse reports the problem.
+    loadBook(book.id, translation).then(
+      (chapters) => {
+        verses = chapters[chapter - 1];
+        preview();
+      },
+      () => {},
+    );
+    return element;
   }
 
   function bookButton(book: Book) {
@@ -80,12 +153,13 @@ export function createPicker(dialog: HTMLDialogElement, progress: Progress, onPi
   input.addEventListener("keydown", (e) => {
     if (e.key !== "Enter") return;
     e.stopPropagation(); // the typing test would take it as "next" once the dialog is closed
-    const { matches, book, chapter = 1, verse = 1, valid } = selection();
-    if (book && valid) pick({ book: book.id, chapter, verse });
+    const { matches, book, chapter = 1, verse = 1, end, valid } = selection();
+    if (book && valid) pick({ book: book.id, chapter, verse, end });
     else if (!book && matches.length && input.value.trim()) setQuery(`${bookName(matches[0]!, translation)} `);
   });
-  dialog.addEventListener("click", (e) => {
-    if (e.target === dialog) dialog.close(); // the backdrop
+  // The backdrop. Not on click, which would also fire when a drag ends out there.
+  dialog.addEventListener("mousedown", (e) => {
+    if (e.target === dialog) dialog.close();
   });
 
   return {

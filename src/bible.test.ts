@@ -67,6 +67,15 @@ describe("passages", () => {
     expect(passageFrom(["", "And so on."], 1)).toEqual({ end: 2, text: "And so on." });
   });
 
+  test("can be an exact range of any length", () => {
+    const chapter = [verse(5), verse(5), verse(60), verse(5)];
+    expect(passageFrom(chapter, 1, 1)).toEqual({ end: 1, text: verse(5) });
+    expect(passageFrom(chapter, 2, 4).end).toBe(4);
+    expect(passageFrom(["Before.", "", verse(50)], 2, 2).end).toBe(3); // nothing to type in just that verse
+    const at = { book: "PSA", chapter: 51, verse: 18, end: 21 };
+    expect(clamp(at, "kjv")).toEqual({ ...at, end: 19 });
+  });
+
   test("move to an existing verse when the translation counts differently", () => {
     expect(clamp({ book: "JOL", chapter: 4, verse: 21 }, "kjv")).toEqual({ book: "JOL", chapter: 3, verse: 21 });
     expect(clamp({ book: "PSA", chapter: 51, verse: 21 }, "kjv")).toEqual({ book: "PSA", chapter: 51, verse: 19 });
@@ -90,6 +99,9 @@ describe("search", () => {
   test("reads chapter and verse", () => {
     expect(search("John 3:16")).toMatchObject({ chapter: 3, verse: 16 });
     expect(search("1. Johannes 4,7")).toMatchObject({ chapter: 4, verse: 7 });
+    expect(search("John 3:16-18")).toMatchObject({ chapter: 3, verse: 16, end: 18 });
+    expect(search("1. Johannes 4,7 – 8")).toMatchObject({ chapter: 4, verse: 7, end: 8 });
+    expect(search("John 3:16-")).toMatchObject({ chapter: 3, verse: 16, end: undefined });
     expect(search("1 cor 13")).toMatchObject({ chapter: 13, verse: undefined });
     expect(search("3 john")).toMatchObject({ chapter: undefined });
   });
@@ -97,8 +109,8 @@ describe("search", () => {
   test("understands every full reference it is given by the buttons", () => {
     for (const b of books) {
       for (const name of [b.en, b.de]) {
-        expect(search(`${name} `)).toEqual({ matches: [b], chapter: undefined, verse: undefined });
-        expect(search(`${name} 1:`)).toEqual({ matches: [b], chapter: 1, verse: undefined });
+        expect(search(`${name} `)).toEqual({ matches: [b], chapter: undefined, verse: undefined, end: undefined });
+        expect(search(`${name} 1:`)).toEqual({ matches: [b], chapter: 1, verse: undefined, end: undefined });
       }
     }
   });

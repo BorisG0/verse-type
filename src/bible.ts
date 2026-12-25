@@ -2,7 +2,8 @@ import data from "./books.json";
 
 export type Translation = "kjv" | "web" | "luther";
 export type Book = { id: string; en: string; de: string; verses: Record<Translation, number[]> };
-export type Position = { book: string; chapter: number; verse: number };
+/** Where to start reading. With `end` it is that exact range, otherwise as many verses as make a good passage. */
+export type Position = { book: string; chapter: number; verse: number; end?: number };
 export type Range = { book: string; chapter: number; start: number; end: number };
 
 export const TRANSLATIONS: Translation[] = ["kjv", "web", "luther"];
@@ -19,39 +20,46 @@ export function formatReference({ book, chapter, start, end }: Range, translatio
   return `${bookName(findBook(book), translation)} ${chapter}${separator}${start}${end > start ? `-${end}` : ""}`;
 }
 
-const cache = new Map<string, string[][]>();
+const cache = new Map<string, Promise<string[][]>>();
 
-/** Fetches one book as chapters of verses. */
-export async function loadBook(book: string, translation: Translation): Promise<string[][]> {
+/** Fetches one book as chapters of verses, once. A failed attempt can be repeated. */
+export function loadBook(book: string, translation: Translation): Promise<string[][]> {
   const path = `bible/${translation}/${book}.json`;
-  const cached = cache.get(path);
-  if (cached) return cached;
-  const res = await fetch(path);
-  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
-  const chapters: string[][] = await res.json();
-  cache.set(path, chapters);
+  let chapters = cache.get(path);
+  if (!chapters) {
+    chapters = fetch(path).then((res) => {
+      if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+      return res.json();
+    });
+    chapters.catch(() => cache.delete(path));
+    cache.set(path, chapters);
+  }
   return chapters;
 }
 
 /** Moves a position from another translation onto a verse that exists in this one. */
-export function clamp({ book, chapter, verse }: Position, translation: Translation): Position {
+export function clamp({ book, chapter, verse, end }: Position, translation: Translation): Position {
   const counts = findBook(book).verses[translation];
   const c = Math.min(chapter, counts.length);
-  return { book, chapter: c, verse: Math.min(verse, counts[c - 1]!) };
+  const last = counts[c - 1]!;
+  return { book, chapter: c, verse: Math.min(verse, last), end: end && Math.min(end, last) };
 }
 
 const MIN_WORDS = 40;
 const MIN_REST = 15;
 const countWords = (text: string) => text.split(" ").filter(Boolean).length;
 
-/** Collects whole verses from `verse` on until there is enough to type. Never crosses into the next chapter. */
-export function passageFrom(chapter: string[], verse: number): { end: number; text: string } {
+/** The verses up to `exactEnd`, or else as many as make enough to type. Never crosses into the next chapter. */
+export function passageFrom(chapter: string[], verse: number, exactEnd?: number): { end: number; text: string } {
+  // Verses that a translation leaves out are empty.
+  const textUntil = (end: number) => chapter.slice(verse - 1, end).filter(Boolean).join(" ");
+  if (exactEnd && textUntil(exactEnd)) return { end: exactEnd, text: textUntil(exactEnd) };
+
   let end = verse;
-  while (end < chapter.length && countWords(chapter.slice(verse - 1, end).join(" ")) < MIN_WORDS) end++;
+  while (end < chapter.length && countWords(textUntil(end)) < MIN_WORDS) end++;
   // A few leftover words are not worth a passage of their own.
   if (countWords(chapter.slice(end).join(" ")) < MIN_REST) end = chapter.length;
-  // Verses that a translation leaves out are empty.
-  return { end, text: chapter.slice(verse - 1, end).filter(Boolean).join(" ") };
+  return { end, text: textUntil(end) };
 }
 
 /** Where to read on after a passage. Revelation leads back to Genesis. */
@@ -67,11 +75,13 @@ export function positionAfter({ book, chapter, end }: Range, translation: Transl
 const simplify = (text: string) =>
   text.toLowerCase().normalize("NFD").replaceAll("ß", "ss").replace(/[^a-z0-9]/g, "");
 
-export type Search = { matches: Book[]; chapter?: number; verse?: number };
+export type Search = { matches: Book[]; chapter?: number; verse?: number; end?: number };
 
-/** Understands "john", "1 cor 13", "John 3:16" and "Johannes 3,16". English and German names always both work. */
+/** Understands "john", "1 cor 13", "John 3:16-18" and "Johannes 3,16". English and German names always both work. */
 export function search(query: string): Search {
-  const [, name = "", chapter, verse] = query.trim().match(/^(\d?\D*)(\d+)?(?:\D+(\d+)?)?/)!;
+  const [, name = "", chapter, verse, end] = query
+    .trim()
+    .match(/^(\d?\D*)(\d+)?(?:\D+(\d+)?(?:\s*[-\u2013]\s*(\d+)?)?)?/)!;
   const wanted = simplify(name);
   const named = (test: (name: string) => boolean) => books.filter((b) => [b.en, b.de].some((n) => test(simplify(n))));
   const exact = named((n) => n === wanted || `${n}s` === wanted); // "Psalms"
@@ -79,5 +89,6 @@ export function search(query: string): Search {
     matches: exact.length ? exact : named((n) => n.startsWith(wanted)),
     chapter: chapter ? Number(chapter) : undefined,
     verse: verse ? Number(verse) : undefined,
+    end: end ? Number(end) : undefined,
   };
 }
