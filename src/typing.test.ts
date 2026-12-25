@@ -2,17 +2,16 @@ import { describe, expect, test } from "bun:test";
 import { TypingTest } from "./typing";
 import { randomVerse, verseOfTheDay, verses } from "./verses";
 
-/** Types `text` with `ms` between keystrokes, starting at 0. */
-function run(target: string, text: string, ms = 100) {
+/** Types `text` with 100 ms between keystrokes, starting at 0. */
+function run(target: string, text: string) {
   const t = new TypingTest(target);
-  [...text].forEach((c, i) => t.type(c, i * ms));
+  [...text].forEach((c, i) => t.type(c, i * 100));
   return t;
 }
 
 describe("TypingTest", () => {
   test("is idle until the first key", () => {
     const t = new TypingTest("abc");
-    expect(t.started).toBe(false);
     expect(t.stats(9999)).toEqual({ wpm: 0, accuracy: 100, errors: 0, seconds: 0 });
   });
 
@@ -75,6 +74,6 @@ describe("verses", () => {
   });
 
   test("random never repeats the current verse", () => {
-    for (let i = 0; i < 500; i++) expect(randomVerse(verses[0])).not.toBe(verses[0]!);
+    for (let i = 0; i < 500; i++) expect(randomVerse(verses[0]!)).not.toBe(verses[0]!);
   });
 });

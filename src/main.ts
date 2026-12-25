@@ -9,6 +9,7 @@ let mode: "daily" | "random" = "daily";
 let verse: Verse = verseOfTheDay();
 let test: TypingTest;
 let letters: HTMLSpanElement[] = [];
+
 const caret = document.createElement("div");
 caret.id = "caret";
 
@@ -27,6 +28,7 @@ function start() {
   $("test").hidden = false;
   $("results").hidden = true;
   $("restart-hint").hidden = false;
+  dropFocus();
   render();
 }
 
@@ -42,7 +44,8 @@ function moveCaret() {
   const next = letters[test.typed.length];
   if (!next) return;
   caret.style.height = `${next.offsetHeight}px`;
-  caret.style.transform = `translate(${next.offsetLeft - 2}px, ${next.offsetTop}px)`;
+  caret.style.left = `${next.offsetLeft - 2}px`;
+  caret.style.top = `${next.offsetTop}px`;
 }
 
 function renderLive() {
@@ -73,7 +76,13 @@ function showResults() {
   }
 }
 
-function nextRandom() {
+function startDaily() {
+  mode = "daily";
+  verse = verseOfTheDay();
+  start();
+}
+
+function startRandom() {
   mode = "random";
   verse = randomVerse(verse);
   start();
@@ -84,22 +93,10 @@ function dropFocus() {
   (document.activeElement as HTMLElement | null)?.blur();
 }
 
-/** Runs a button's action, then drops focus so the next space goes to the test. */
-function onClick(button: HTMLElement, action: () => void) {
-  button.addEventListener("click", () => {
-    action();
-    dropFocus();
-  });
-}
-
-onClick($("random"), nextRandom);
-onClick($("daily"), () => {
-  mode = "daily";
-  verse = verseOfTheDay();
-  start();
-});
+$("daily").addEventListener("click", startDaily);
+$("random").addEventListener("click", startRandom);
 for (const button of translationButtons) {
-  onClick(button, () => {
+  button.addEventListener("click", () => {
     translation = button.dataset.translation as Translation;
     localStorage.setItem("translation", translation);
     start();
@@ -112,16 +109,15 @@ document.addEventListener("keydown", (e) => {
 
   if (e.key === "Tab" && !e.shiftKey && !e.ctrlKey && !e.altKey) {
     e.preventDefault();
-    dropFocus();
-    if (mode === "daily" && test.finished) nextRandom();
+    if (mode === "daily" && test.finished) startRandom();
     else start();
   } else if (e.key === "Enter") {
     e.preventDefault();
-    if (!e.repeat) nextRandom();
+    if (!e.repeat) startRandom();
   } else if (e.key === "Backspace") {
     e.preventDefault();
     test.backspace(e.ctrlKey || e.altKey);
-    if (!test.finished) render();
+    render();
   } else if (e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
     e.preventDefault(); // stops Space scrolling and Firefox quick find
     if (test.finished) return;
@@ -133,10 +129,8 @@ document.addEventListener("keydown", (e) => {
 });
 
 window.addEventListener("resize", moveCaret);
-setInterval(() => {
-  if (test.started && !test.finished) renderLive();
-}, 250);
+setInterval(renderLive, 250);
 
 // Once today's verse is done, later visits open on a random one.
-if (localStorage.getItem("dailyDone") === verse.ref) nextRandom();
-else start();
+if (localStorage.getItem("dailyDone") === verse.ref) startRandom();
+else startDaily();

@@ -1,6 +1,7 @@
 :root {
   color-scheme: dark;
   --bg: #1f1d1a;
+  --subtle: #35312b;
   --dim: #8c8477;
   --text: #d8d1c2;
   --accent: #b39e78;
@@ -40,7 +41,7 @@ button {
 button:hover { color: var(--text); }
 button[aria-pressed="true"] { color: var(--accent); }
 button:focus-visible { outline: 2px solid var(--accent); border-radius: 4px; }
-.divider { width: 2px; height: 1.2rem; background: #3d3933; }
+.divider { width: 2px; height: 1.2rem; background: var(--subtle); }
 
 main { display: grid; align-items: center; padding-block: 2rem; }
 
@@ -52,8 +53,6 @@ main { display: grid; align-items: center; padding-block: 2rem; }
 
 #caret {
   position: absolute;
-  top: 0;
-  left: 0;
   width: 3px;
   border-radius: 2px;
   background: var(--accent);
@@ -66,4 +65,4 @@ main { display: grid; align-items: center; padding-block: 2rem; }
 #result-reference { color: var(--text); font-size: 1.15rem; }
 #new-best { color: var(--accent); }
 
-kbd { padding: 0.1rem 0.4rem; border-radius: 4px; background: #35312b; color: var(--text); font: inherit; }
+kbd { padding: 0.1rem 0.4rem; border-radius: 4px; background: var(--subtle); color: var(--text); font: inherit; }

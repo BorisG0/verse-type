@@ -11,7 +11,7 @@ export function verseOfTheDay(date = new Date()): Verse {
   return verses[(day * 37) % verses.length]!;
 }
 
-export function randomVerse(except?: Verse): Verse {
+export function randomVerse(except: Verse): Verse {
   const pool = verses.filter((v) => v !== except);
   return pool[Math.floor(Math.random() * pool.length)]!;
 }

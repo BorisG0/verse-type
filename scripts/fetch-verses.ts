@@ -1,5 +1,7 @@
 // Rebuilds src/verses.json from bible-api.com (public-domain KJV and WEB texts).
 // The app never calls the API itself. To add verses, edit REFS and run `bun run verses`.
+import type { Translation, Verse } from "../src/verses";
+
 const REFS = `
 Genesis 1:1; Genesis 1:27; Genesis 50:20; Exodus 14:14; Numbers 6:24-26; Deuteronomy 6:5; Deuteronomy 31:6;
 Joshua 1:9; 1 Samuel 16:7; 2 Chronicles 7:14; Nehemiah 8:10; Job 19:25;
@@ -38,7 +40,7 @@ function clean(text: string): string {
     .trim();
 }
 
-async function get(ref: string, translation: string): Promise<string> {
+async function get(ref: string, translation: Translation): Promise<string> {
   const url = `https://bible-api.com/${encodeURIComponent(ref)}?translation=${translation}`;
   for (let attempt = 0; attempt < 6; attempt++) {
     await Bun.sleep(attempt ? 15_000 : 2_100); // the API allows 15 requests per 30s
@@ -53,9 +55,9 @@ async function get(ref: string, translation: string): Promise<string> {
   throw new Error(`${ref}: gave up after retries`);
 }
 
-const verses: { ref: string; kjv: string; web: string }[] = [];
+const verses: Verse[] = [];
 for (const ref of REFS) {
   verses.push({ ref, kjv: await get(ref, "kjv"), web: await get(ref, "web") });
   console.log(`${verses.length}/${REFS.length} ${ref}`);
 }
-await Bun.write(new URL("../src/verses.json", import.meta.url).pathname, JSON.stringify(verses, null, 2) + "\n");
+await Bun.write(new URL("../src/verses.json", import.meta.url), JSON.stringify(verses, null, 2) + "\n");

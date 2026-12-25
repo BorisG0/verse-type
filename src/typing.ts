@@ -1,10 +1,3 @@
-export interface Stats {
-  wpm: number;
-  accuracy: number;
-  errors: number;
-  seconds: number;
-}
-
 /** One attempt at typing `target`. Times are in milliseconds, passed in by the caller. */
 export class TypingTest {
   typed = "";
@@ -14,10 +7,6 @@ export class TypingTest {
   private finishedAt: number | null = null;
 
   constructor(readonly target: string) {}
-
-  get started() {
-    return this.startedAt !== null;
-  }
 
   get finished() {
     return this.finishedAt !== null;
@@ -42,7 +31,7 @@ export class TypingTest {
   }
 
   /** WPM counts only correct characters, 5 to a word. Corrected mistakes still lower accuracy. */
-  stats(now: number): Stats {
+  stats(now: number) {
     const elapsed = this.startedAt === null ? 0 : (this.finishedAt ?? now) - this.startedAt;
     let correct = 0;
     for (let i = 0; i < this.typed.length; i++) if (this.isCorrect(i)) correct++;
