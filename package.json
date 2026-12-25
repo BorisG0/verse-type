@@ -1,0 +1,11 @@
+{
+  "name": "verse-type",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun server.ts",
+    "test": "bun test",
+    "build": "bun build ./index.html --outdir dist --minify",
+    "verses": "bun scripts/fetch-verses.ts"
+  }
+}
