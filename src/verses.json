@@ -1,682 +1,2314 @@
 [
   {
-    "ref": "Genesis 1:1",
+    "range": {
+      "book": "GEN",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "GEN",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "In the beginning God created the heaven and the earth.",
-    "web": "In the beginning, God created the heavens and the earth."
+    "web": "In the beginning, God created the heavens and the earth.",
+    "luther": "Am Anfang schuf Gott Himmel und Erde."
   },
   {
-    "ref": "Genesis 1:27",
+    "range": {
+      "book": "GEN",
+      "chapter": 1,
+      "start": 27,
+      "end": 27
+    },
+    "lutherRange": {
+      "book": "GEN",
+      "chapter": 1,
+      "start": 27,
+      "end": 27
+    },
     "kjv": "So God created man in his own image, in the image of God created he him; male and female created he them.",
-    "web": "God created man in his own image. In God's image he created him; male and female he created them."
+    "web": "God created man in his own image. In God's image he created him; male and female he created them.",
+    "luther": "Und Gott schuf den Menschen ihm zum Bilde, zum Bilde Gottes schuf er ihn; und schuf sie einen Mann und ein Weib."
   },
   {
-    "ref": "Genesis 50:20",
+    "range": {
+      "book": "GEN",
+      "chapter": 50,
+      "start": 20,
+      "end": 20
+    },
+    "lutherRange": {
+      "book": "GEN",
+      "chapter": 50,
+      "start": 20,
+      "end": 20
+    },
     "kjv": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.",
-    "web": "As for you, you meant evil against me, but God meant it for good, to bring to pass, as it is today, to save many people alive."
+    "web": "As for you, you meant evil against me, but God meant it for good, to bring to pass, as it is today, to save many people alive.",
+    "luther": "Ihr gedachtet's böse mit mir zu machen; aber Gott gedachte es gut zu machen, daß er täte, wie es jetzt am Tage ist, zu erhalten viel Volks."
   },
   {
-    "ref": "Exodus 14:14",
+    "range": {
+      "book": "EXO",
+      "chapter": 14,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "EXO",
+      "chapter": 14,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "The LORD shall fight for you, and ye shall hold your peace.",
-    "web": "Yahweh will fight for you, and you shall be still."
+    "web": "Yahweh will fight for you, and you shall be still.",
+    "luther": "Der HERR wird für euch streiten, und ihr werdet still sein."
   },
   {
-    "ref": "Numbers 6:24-26",
+    "range": {
+      "book": "NUM",
+      "chapter": 6,
+      "start": 24,
+      "end": 26
+    },
+    "lutherRange": {
+      "book": "NUM",
+      "chapter": 6,
+      "start": 24,
+      "end": 26
+    },
     "kjv": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.",
-    "web": "'Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.'"
+    "web": "'Yahweh bless you, and keep you. Yahweh make his face to shine on you, and be gracious to you. Yahweh lift up his face toward you, and give you peace.'",
+    "luther": "Der HERR segne dich und behüte dich; der HERR lasse sein Angesicht leuchten über dir und sei dir gnädig; der HERR hebe sein Angesicht über dich und gebe dir Frieden."
   },
   {
-    "ref": "Deuteronomy 6:5",
+    "range": {
+      "book": "DEU",
+      "chapter": 6,
+      "start": 5,
+      "end": 5
+    },
+    "lutherRange": {
+      "book": "DEU",
+      "chapter": 6,
+      "start": 5,
+      "end": 5
+    },
     "kjv": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
-    "web": "You shall love Yahweh your God with all your heart, with all your soul, and with all your might."
+    "web": "You shall love Yahweh your God with all your heart, with all your soul, and with all your might.",
+    "luther": "Und du sollst den HERRN, deinen Gott, liebhaben von ganzem Herzen, von ganzer Seele, von allem Vermögen."
   },
   {
-    "ref": "Deuteronomy 31:6",
+    "range": {
+      "book": "DEU",
+      "chapter": 31,
+      "start": 6,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "DEU",
+      "chapter": 31,
+      "start": 6,
+      "end": 6
+    },
     "kjv": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
-    "web": "Be strong and courageous. Don't be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you."
+    "web": "Be strong and courageous. Don't be afraid or scared of them; for Yahweh your God himself is who goes with you. He will not fail you nor forsake you.",
+    "luther": "Seid getrost und unverzagt, fürchtet euch nicht und laßt euch nicht vor ihnen grauen; denn der HERR, dein Gott, wird selber mit dir wandeln und wird die Hand nicht abtun noch dich verlassen."
   },
   {
-    "ref": "Joshua 1:9",
+    "range": {
+      "book": "JOS",
+      "chapter": 1,
+      "start": 9,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "JOS",
+      "chapter": 1,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
-    "web": "Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go."
+    "web": "Haven't I commanded you? Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.",
+    "luther": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst."
   },
   {
-    "ref": "1 Samuel 16:7",
+    "range": {
+      "book": "1SA",
+      "chapter": 16,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "1SA",
+      "chapter": 16,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the LORD seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart.",
-    "web": "But Yahweh said to Samuel, \"Don't look on his face, or on the height of his stature, because I have rejected him; for I don't see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart.\""
+    "web": "But Yahweh said to Samuel, \"Don't look on his face, or on the height of his stature, because I have rejected him; for I don't see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart.\"",
+    "luther": "Aber der HERR sprach zu Samuel: Sieh nicht an seine Gestalt noch seine große Person; ich habe ihn verworfen. Denn es geht nicht, wie ein Mensch sieht: ein Mensch sieht, was vor Augen ist; der HERR aber sieht das Herz an."
   },
   {
-    "ref": "2 Chronicles 7:14",
+    "range": {
+      "book": "2CH",
+      "chapter": 7,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "2CH",
+      "chapter": 7,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
-    "web": "if my people, who are called by my name, will humble themselves, pray, seek my face, and turn from their wicked ways; then I will hear from heaven, will forgive their sin, and will heal their land."
+    "web": "if my people, who are called by my name, will humble themselves, pray, seek my face, and turn from their wicked ways; then I will hear from heaven, will forgive their sin, and will heal their land.",
+    "luther": "und mein Volk sich demütigt, das nach meinem Namen genannt ist, daß sie beten und mein Angesicht suchen und sich von ihren bösen Wegen bekehren werden: so will ich vom Himmel hören und ihre Sünde vergeben und ihr Land heilen."
   },
   {
-    "ref": "Nehemiah 8:10",
+    "range": {
+      "book": "NEH",
+      "chapter": 8,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "NEH",
+      "chapter": 8,
+      "start": 10,
+      "end": 10
+    },
     "kjv": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
-    "web": "Then he said to them, \"Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don't be grieved, for the joy of Yahweh is your strength.\""
+    "web": "Then he said to them, \"Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don't be grieved, for the joy of Yahweh is your strength.\"",
+    "luther": "Darum sprach er zu ihnen: Geht hin und eßt das Fette und trinkt das Süße und sendet denen auch Teile, die nichts für sich bereitet haben; denn dieser Tag ist heilig unserm HERRN. Und bekümmert euch nicht; denn die Freude am HERRN ist eure Stärke."
   },
   {
-    "ref": "Job 19:25",
+    "range": {
+      "book": "JOB",
+      "chapter": 19,
+      "start": 25,
+      "end": 25
+    },
+    "lutherRange": {
+      "book": "JOB",
+      "chapter": 19,
+      "start": 25,
+      "end": 25
+    },
     "kjv": "For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:",
-    "web": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth."
+    "web": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+    "luther": "Aber ich weiß, daß mein Erlöser lebt; und als der letzte wird er über dem Staube sich erheben."
   },
   {
-    "ref": "Psalm 1:1-2",
+    "range": {
+      "book": "PSA",
+      "chapter": 1,
+      "start": 1,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 1,
+      "start": 1,
+      "end": 2
+    },
     "kjv": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful. But his delight is in the law of the LORD; and in his law doth he meditate day and night.",
-    "web": "Blessed is the man who doesn't walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers; but his delight is in Yahweh's law. On his law he meditates day and night."
+    "web": "Blessed is the man who doesn't walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers; but his delight is in Yahweh's law. On his law he meditates day and night.",
+    "luther": "Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg der Sünder noch sitzt, da die Spötter sitzen, sondern hat Lust zum Gesetz des HERRN und redet von seinem Gesetz Tag und Nacht!"
   },
   {
-    "ref": "Psalm 16:8",
+    "range": {
+      "book": "PSA",
+      "chapter": 16,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 16,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "I have set the LORD always before me: because he is at my right hand, I shall not be moved.",
-    "web": "I have set Yahweh always before me. Because he is at my right hand, I shall not be moved."
+    "web": "I have set Yahweh always before me. Because he is at my right hand, I shall not be moved.",
+    "luther": "Ich habe den HERRN allezeit vor Augen; denn er ist mir zur Rechten, so werde ich fest bleiben."
   },
   {
-    "ref": "Psalm 16:11",
+    "range": {
+      "book": "PSA",
+      "chapter": 16,
+      "start": 11,
+      "end": 11
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 16,
+      "start": 11,
+      "end": 11
+    },
     "kjv": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.",
-    "web": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
+    "web": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+    "luther": "Du tust mir kund den Weg zum Leben; vor dir ist Freude die Fülle und liebliches Wesen zu deiner Rechten ewiglich."
   },
   {
-    "ref": "Psalm 18:2",
+    "range": {
+      "book": "PSA",
+      "chapter": 18,
+      "start": 2,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 18,
+      "start": 3,
+      "end": 3
+    },
     "kjv": "The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower.",
-    "web": "Yahweh is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower."
+    "web": "Yahweh is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+    "luther": "HERR, mein Fels, meine Burg, mein Erretter, mein Gott, mein Hort, auf den ich traue, mein Schild und Horn meines Heils und mein Schutz!"
   },
   {
-    "ref": "Psalm 19:1",
+    "range": {
+      "book": "PSA",
+      "chapter": 19,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 19,
+      "start": 2,
+      "end": 2
+    },
     "kjv": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
-    "web": "The heavens declare the glory of God. The expanse shows his handiwork."
+    "web": "The heavens declare the glory of God. The expanse shows his handiwork.",
+    "luther": "Die Himmel erzählen die Ehre Gottes, und die Feste verkündigt seiner Hände Werk."
   },
   {
-    "ref": "Psalm 19:14",
+    "range": {
+      "book": "PSA",
+      "chapter": 19,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 19,
+      "start": 15,
+      "end": 15
+    },
     "kjv": "Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.",
-    "web": "Let the words of my mouth and the meditation of my heart be acceptable in your sight, Yahweh, my rock, and my redeemer."
+    "web": "Let the words of my mouth and the meditation of my heart be acceptable in your sight, Yahweh, my rock, and my redeemer.",
+    "luther": "Laß dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein Erlöser."
   },
   {
-    "ref": "Psalm 23:1-3",
+    "range": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 1,
+      "end": 3
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 1,
+      "end": 3
+    },
     "kjv": "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.",
-    "web": "Yahweh is my shepherd: I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name's sake."
+    "web": "Yahweh is my shepherd: I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name's sake.",
+    "luther": "Der HERR ist mein Hirte; mir wird nichts mangeln. Er weidet mich auf grüner Aue und führet mich zum frischen Wasser. Er erquicket meine Seele; er führet mich auf rechter Straße um seines Namens willen."
   },
   {
-    "ref": "Psalm 23:4",
+    "range": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 4,
+      "end": 4
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
-    "web": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me."
+    "web": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.",
+    "luther": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab trösten mich."
   },
   {
-    "ref": "Psalm 23:6",
+    "range": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 6,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 23,
+      "start": 6,
+      "end": 6
+    },
     "kjv": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.",
-    "web": "Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in Yahweh's house forever."
+    "web": "Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in Yahweh's house forever.",
+    "luther": "Gutes und Barmherzigkeit werden mir folgen mein Leben lang, und ich werde bleiben im Hause des HERRN immerdar."
   },
   {
-    "ref": "Psalm 27:1",
+    "range": {
+      "book": "PSA",
+      "chapter": 27,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 27,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
-    "web": "Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?"
+    "web": "Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid?",
+    "luther": "Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten! Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen!"
   },
   {
-    "ref": "Psalm 27:14",
+    "range": {
+      "book": "PSA",
+      "chapter": 27,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 27,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
-    "web": "Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh."
+    "web": "Wait for Yahweh. Be strong, and let your heart take courage. Yes, wait for Yahweh.",
+    "luther": "Harre des HERRN! Sei getrost und unverzagt und harre des HERRN!"
   },
   {
-    "ref": "Psalm 34:8",
+    "range": {
+      "book": "PSA",
+      "chapter": 34,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 34,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "O taste and see that the LORD is good: blessed is the man that trusteth in him.",
-    "web": "Oh taste and see that Yahweh is good. Blessed is the man who takes refuge in him."
+    "web": "Oh taste and see that Yahweh is good. Blessed is the man who takes refuge in him.",
+    "luther": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn traut!"
   },
   {
-    "ref": "Psalm 34:18",
+    "range": {
+      "book": "PSA",
+      "chapter": 34,
+      "start": 18,
+      "end": 18
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 34,
+      "start": 19,
+      "end": 19
+    },
     "kjv": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
-    "web": "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit."
+    "web": "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit.",
+    "luther": "Der HERR ist nahe bei denen, die zerbrochnes Herzens sind, und hilft denen, die ein zerschlagen Gemüt haben."
   },
   {
-    "ref": "Psalm 37:4",
+    "range": {
+      "book": "PSA",
+      "chapter": 37,
+      "start": 4,
+      "end": 4
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 37,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart.",
-    "web": "Also delight yourself in Yahweh, and he will give you the desires of your heart."
+    "web": "Also delight yourself in Yahweh, and he will give you the desires of your heart.",
+    "luther": "Habe Deine Lust am HERRN; der wird dir geben, was dein Herz wünschet."
   },
   {
-    "ref": "Psalm 46:1",
+    "range": {
+      "book": "PSA",
+      "chapter": 46,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 46,
+      "start": 2,
+      "end": 2
+    },
     "kjv": "God is our refuge and strength, a very present help in trouble.",
-    "web": "God is our refuge and strength, a very present help in trouble."
+    "web": "God is our refuge and strength, a very present help in trouble.",
+    "luther": "Gott ist unsre Zuversicht und Stärke. Eine Hilfe in den großen Nöten, die uns getroffen haben."
   },
   {
-    "ref": "Psalm 46:10",
+    "range": {
+      "book": "PSA",
+      "chapter": 46,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 46,
+      "start": 11,
+      "end": 11
+    },
     "kjv": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
-    "web": "\"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\""
+    "web": "\"Be still, and know that I am God. I will be exalted among the nations. I will be exalted in the earth.\"",
+    "luther": "Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden."
   },
   {
-    "ref": "Psalm 51:10",
+    "range": {
+      "book": "PSA",
+      "chapter": 51,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 51,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "Create in me a clean heart, O God; and renew a right spirit within me.",
-    "web": "Create in me a clean heart, O God. Renew a right spirit within me."
+    "web": "Create in me a clean heart, O God. Renew a right spirit within me.",
+    "luther": "Schaffe in mir, Gott, ein reines Herz und gib mir einen neuen, gewissen Geist."
   },
   {
-    "ref": "Psalm 55:22",
+    "range": {
+      "book": "PSA",
+      "chapter": 55,
+      "start": 22,
+      "end": 22
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 55,
+      "start": 23,
+      "end": 23
+    },
     "kjv": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved.",
-    "web": "Cast your burden on Yahweh, and he will sustain you. He will never allow the righteous to be moved."
+    "web": "Cast your burden on Yahweh, and he will sustain you. He will never allow the righteous to be moved.",
+    "luther": "Wirf dein Anliegen auf den HERRN; der wird dich versorgen und wird den Gerechten nicht ewiglich in Unruhe lassen."
   },
   {
-    "ref": "Psalm 56:3",
+    "range": {
+      "book": "PSA",
+      "chapter": 56,
+      "start": 3,
+      "end": 3
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 56,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "What time I am afraid, I will trust in thee.",
-    "web": "When I am afraid, I will put my trust in you."
+    "web": "When I am afraid, I will put my trust in you.",
+    "luther": "Wenn ich mich fürchte, so hoffe ich auf dich."
   },
   {
-    "ref": "Psalm 73:26",
+    "range": {
+      "book": "PSA",
+      "chapter": 73,
+      "start": 26,
+      "end": 26
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 73,
+      "start": 26,
+      "end": 26
+    },
     "kjv": "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.",
-    "web": "My flesh and my heart fails, but God is the strength of my heart and my portion forever."
+    "web": "My flesh and my heart fails, but God is the strength of my heart and my portion forever.",
+    "luther": "Wenn mir gleich Leib und Seele verschmachtet, so bist du doch, Gott, allezeit meines Herzens Trost und mein Teil."
   },
   {
-    "ref": "Psalm 90:12",
+    "range": {
+      "book": "PSA",
+      "chapter": 90,
+      "start": 12,
+      "end": 12
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 90,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "So teach us to number our days, that we may apply our hearts unto wisdom.",
-    "web": "So teach us to count our days, that we may gain a heart of wisdom."
+    "web": "So teach us to count our days, that we may gain a heart of wisdom.",
+    "luther": "Lehre uns bedenken, daß wir sterben müssen, auf daß wir klug werden."
   },
   {
-    "ref": "Psalm 91:1-2",
+    "range": {
+      "book": "PSA",
+      "chapter": 91,
+      "start": 1,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 91,
+      "start": 1,
+      "end": 2
+    },
     "kjv": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust.",
-    "web": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of Yahweh, \"He is my refuge and my fortress; my God, in whom I trust.\""
+    "web": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of Yahweh, \"He is my refuge and my fortress; my God, in whom I trust.\"",
+    "luther": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen bleibt, der spricht zu dem HERRN: Meine Zuversicht und meine Burg, mein Gott, auf den ich hoffe."
   },
   {
-    "ref": "Psalm 100:4-5",
+    "range": {
+      "book": "PSA",
+      "chapter": 100,
+      "start": 4,
+      "end": 5
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 100,
+      "start": 4,
+      "end": 5
+    },
     "kjv": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name. For the LORD is good; his mercy is everlasting; and his truth endureth to all generations.",
-    "web": "Enter into his gates with thanksgiving, into his courts with praise. Give thanks to him, and bless his name. For Yahweh is good. His loving kindness endures forever, his faithfulness to all generations."
+    "web": "Enter into his gates with thanksgiving, into his courts with praise. Give thanks to him, and bless his name. For Yahweh is good. His loving kindness endures forever, his faithfulness to all generations.",
+    "luther": "Geht zu seinen Toren ein mit Danken, zu seinen Vorhöfen mit Loben; danket ihm, lobet seinen Namen! Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Wahrheit für und für."
   },
   {
-    "ref": "Psalm 103:12",
+    "range": {
+      "book": "PSA",
+      "chapter": 103,
+      "start": 12,
+      "end": 12
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 103,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "As far as the east is from the west, so far hath he removed our transgressions from us.",
-    "web": "As far as the east is from the west, so far has he removed our transgressions from us."
+    "web": "As far as the east is from the west, so far has he removed our transgressions from us.",
+    "luther": "So ferne der Morgen ist vom Abend, läßt er unsre Übertretungen von uns sein."
   },
   {
-    "ref": "Psalm 118:24",
+    "range": {
+      "book": "PSA",
+      "chapter": 118,
+      "start": 24,
+      "end": 24
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 118,
+      "start": 24,
+      "end": 24
+    },
     "kjv": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
-    "web": "This is the day that Yahweh has made. We will rejoice and be glad in it!"
+    "web": "This is the day that Yahweh has made. We will rejoice and be glad in it!",
+    "luther": "Dies ist der Tag, den der HERR macht; lasset uns freuen und fröhlich darinnen sein."
   },
   {
-    "ref": "Psalm 119:11",
+    "range": {
+      "book": "PSA",
+      "chapter": 119,
+      "start": 11,
+      "end": 11
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 119,
+      "start": 11,
+      "end": 11
+    },
     "kjv": "Thy word have I hid in mine heart, that I might not sin against thee.",
-    "web": "I have hidden your word in my heart, that I might not sin against you."
+    "web": "I have hidden your word in my heart, that I might not sin against you.",
+    "luther": "Ich behalte dein Wort in meinem Herzen, auf daß ich nicht wieder dich sündige."
   },
   {
-    "ref": "Psalm 119:105",
+    "range": {
+      "book": "PSA",
+      "chapter": 119,
+      "start": 105,
+      "end": 105
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 119,
+      "start": 105,
+      "end": 105
+    },
     "kjv": "Thy word is a lamp unto my feet, and a light unto my path.",
-    "web": "Your word is a lamp to my feet, and a light for my path."
+    "web": "Your word is a lamp to my feet, and a light for my path.",
+    "luther": "Dein Wort ist meine Fußes Leuchte und ein Licht auf meinem Wege."
   },
   {
-    "ref": "Psalm 121:1-2",
+    "range": {
+      "book": "PSA",
+      "chapter": 121,
+      "start": 1,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 121,
+      "start": 1,
+      "end": 2
+    },
     "kjv": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.",
-    "web": "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth."
+    "web": "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth.",
+    "luther": "Ich hebe meine Augen auf zu den Bergen von welchen mir Hilfe kommt. Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat."
   },
   {
-    "ref": "Psalm 139:14",
+    "range": {
+      "book": "PSA",
+      "chapter": 139,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 139,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
-    "web": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well."
+    "web": "I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+    "luther": "Ich danke dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine Seele wohl."
   },
   {
-    "ref": "Psalm 139:23-24",
+    "range": {
+      "book": "PSA",
+      "chapter": 139,
+      "start": 23,
+      "end": 24
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 139,
+      "start": 23,
+      "end": 24
+    },
     "kjv": "Search me, O God, and know my heart: try me, and know my thoughts: And see if there be any wicked way in me, and lead me in the way everlasting.",
-    "web": "Search me, God, and know my heart. Try me, and know my thoughts. See if there is any wicked way in me, and lead me in the everlasting way."
+    "web": "Search me, God, and know my heart. Try me, and know my thoughts. See if there is any wicked way in me, and lead me in the everlasting way.",
+    "luther": "Erforsche mich, Gott, und erfahre mein Herz; prüfe mich und erfahre, wie ich's meine. Und siehe, ob ich auf bösem Wege bin, und leite mich auf ewigem Wege."
   },
   {
-    "ref": "Psalm 145:18",
+    "range": {
+      "book": "PSA",
+      "chapter": 145,
+      "start": 18,
+      "end": 18
+    },
+    "lutherRange": {
+      "book": "PSA",
+      "chapter": 145,
+      "start": 18,
+      "end": 18
+    },
     "kjv": "The LORD is nigh unto all them that call upon him, to all that call upon him in truth.",
-    "web": "Yahweh is near to all those who call on him, to all who call on him in truth."
+    "web": "Yahweh is near to all those who call on him, to all who call on him in truth.",
+    "luther": "Der HERR ist nahe allen, die ihn anrufen, allen, die ihn mit Ernst anrufen."
   },
   {
-    "ref": "Proverbs 3:5-6",
+    "range": {
+      "book": "PRO",
+      "chapter": 3,
+      "start": 5,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 3,
+      "start": 5,
+      "end": 6
+    },
     "kjv": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
-    "web": "Trust in Yahweh with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight."
+    "web": "Trust in Yahweh with all your heart, and don't lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "luther": "Verlaß dich auf den HERRN von ganzem Herzen und verlaß dich nicht auf deinen Verstand; sondern gedenke an ihn in allen deinen Wegen, so wird er dich recht führen."
   },
   {
-    "ref": "Proverbs 4:23",
+    "range": {
+      "book": "PRO",
+      "chapter": 4,
+      "start": 23,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 4,
+      "start": 23,
+      "end": 23
+    },
     "kjv": "Keep thy heart with all diligence; for out of it are the issues of life.",
-    "web": "Keep your heart with all diligence, for out of it is the wellspring of life."
+    "web": "Keep your heart with all diligence, for out of it is the wellspring of life.",
+    "luther": "Behüte dein Herz mit allem Fleiß; denn daraus geht das Leben."
   },
   {
-    "ref": "Proverbs 15:1",
+    "range": {
+      "book": "PRO",
+      "chapter": 15,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 15,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "A soft answer turneth away wrath: but grievous words stir up anger.",
-    "web": "A gentle answer turns away wrath, but a harsh word stirs up anger."
+    "web": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+    "luther": "Eine linde Antwort stillt den Zorn; aber ein hartes Wort richtet Grimm an."
   },
   {
-    "ref": "Proverbs 16:3",
+    "range": {
+      "book": "PRO",
+      "chapter": 16,
+      "start": 3,
+      "end": 3
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 16,
+      "start": 3,
+      "end": 3
+    },
     "kjv": "Commit thy works unto the LORD, and thy thoughts shall be established.",
-    "web": "Commit your deeds to Yahweh, and your plans shall succeed."
+    "web": "Commit your deeds to Yahweh, and your plans shall succeed.",
+    "luther": "Befiehl dem HERRN deine Werke, so werden deine Anschläge fortgehen."
   },
   {
-    "ref": "Proverbs 16:9",
+    "range": {
+      "book": "PRO",
+      "chapter": 16,
+      "start": 9,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 16,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "A man's heart deviseth his way: but the LORD directeth his steps.",
-    "web": "A man's heart plans his course, but Yahweh directs his steps."
+    "web": "A man's heart plans his course, but Yahweh directs his steps.",
+    "luther": "Des Menschen Herz erdenkt sich seinen Weg; aber der HERR allein gibt, daß er fortgehe."
   },
   {
-    "ref": "Proverbs 17:17",
+    "range": {
+      "book": "PRO",
+      "chapter": 17,
+      "start": 17,
+      "end": 17
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 17,
+      "start": 17,
+      "end": 17
+    },
     "kjv": "A friend loveth at all times, and a brother is born for adversity.",
-    "web": "A friend loves at all times; and a brother is born for adversity."
+    "web": "A friend loves at all times; and a brother is born for adversity.",
+    "luther": "Ein Freund liebt allezeit, und als ein Bruder wird er in Not erfunden."
   },
   {
-    "ref": "Proverbs 18:10",
+    "range": {
+      "book": "PRO",
+      "chapter": 18,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 18,
+      "start": 10,
+      "end": 10
+    },
     "kjv": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
-    "web": "Yahweh's name is a strong tower: the righteous run to him, and are safe."
+    "web": "Yahweh's name is a strong tower: the righteous run to him, and are safe.",
+    "luther": "Der Name des HERRN ist ein festes Schloß; der Gerechte läuft dahin und wird beschirmt."
   },
   {
-    "ref": "Proverbs 27:17",
+    "range": {
+      "book": "PRO",
+      "chapter": 27,
+      "start": 17,
+      "end": 17
+    },
+    "lutherRange": {
+      "book": "PRO",
+      "chapter": 27,
+      "start": 17,
+      "end": 17
+    },
     "kjv": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
-    "web": "Iron sharpens iron; so a man sharpens his friend's countenance."
+    "web": "Iron sharpens iron; so a man sharpens his friend's countenance.",
+    "luther": "Ein Messer wetzt das andere und ein Mann den andern."
   },
   {
-    "ref": "Ecclesiastes 3:1",
+    "range": {
+      "book": "ECC",
+      "chapter": 3,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "ECC",
+      "chapter": 3,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "To every thing there is a season, and a time to every purpose under the heaven:",
-    "web": "For everything there is a season, and a time for every purpose under heaven:"
+    "web": "For everything there is a season, and a time for every purpose under heaven:",
+    "luther": "Ein jegliches hat seine Zeit, und alles Vornehmen unter dem Himmel hat seine Stunde."
   },
   {
-    "ref": "Isaiah 9:6",
+    "range": {
+      "book": "ISA",
+      "chapter": 9,
+      "start": 6,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 9,
+      "start": 5,
+      "end": 5
+    },
     "kjv": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
-    "web": "For to us a child is born. To us a son is given; and the government will be on his shoulders. His name will be called Wonderful, Counselor, Mighty God, Everlasting Father, Prince of Peace."
+    "web": "For to us a child is born. To us a son is given; and the government will be on his shoulders. His name will be called Wonderful, Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+    "luther": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;"
   },
   {
-    "ref": "Isaiah 26:3",
+    "range": {
+      "book": "ISA",
+      "chapter": 26,
+      "start": 3,
+      "end": 3
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 26,
+      "start": 3,
+      "end": 3
+    },
     "kjv": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
-    "web": "You will keep whoever's mind is steadfast in perfect peace, because he trusts in you."
+    "web": "You will keep whoever's mind is steadfast in perfect peace, because he trusts in you.",
+    "luther": "Du erhältst stets Frieden nach gewisser Zusage; denn man verläßt sich auf dich."
   },
   {
-    "ref": "Isaiah 40:8",
+    "range": {
+      "book": "ISA",
+      "chapter": 40,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 40,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "The grass withereth, the flower fadeth: but the word of our God shall stand for ever.",
-    "web": "The grass withers, the flower fades; but the word of our God stands forever."
+    "web": "The grass withers, the flower fades; but the word of our God stands forever.",
+    "luther": "Das Gras verdorrt, die Blume verwelkt; aber das Wort unsres Gottes bleibt ewiglich."
   },
   {
-    "ref": "Isaiah 40:31",
+    "range": {
+      "book": "ISA",
+      "chapter": 40,
+      "start": 31,
+      "end": 31
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 40,
+      "start": 31,
+      "end": 31
+    },
     "kjv": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
-    "web": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
+    "web": "But those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "luther": "aber die auf den HERRN harren, kriegen neue Kraft, daß sie auffahren mit Flügeln wie Adler, daß sie laufen und nicht matt werden, daß sie wandeln und nicht müde werden."
   },
   {
-    "ref": "Isaiah 41:10",
+    "range": {
+      "book": "ISA",
+      "chapter": 41,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 41,
+      "start": 10,
+      "end": 10
+    },
     "kjv": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
-    "web": "Don't you be afraid, for I am with you. Don't be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness."
+    "web": "Don't you be afraid, for I am with you. Don't be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "luther": "fürchte dich nicht, ich bin mit dir; weiche nicht, denn ich bin dein Gott; ich stärke dich, ich helfe dir auch, ich erhalte dich durch die rechte Hand meiner Gerechtigkeit."
   },
   {
-    "ref": "Isaiah 43:2",
+    "range": {
+      "book": "ISA",
+      "chapter": 43,
+      "start": 2,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 43,
+      "start": 2,
+      "end": 2
+    },
     "kjv": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
-    "web": "When you pass through the waters, I will be with you; and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you."
+    "web": "When you pass through the waters, I will be with you; and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.",
+    "luther": "Denn so du durch Wasser gehst, will ich bei dir sein, daß dich die Ströme nicht sollen ersäufen; und so du ins Feuer gehst, sollst du nicht brennen, und die Flamme soll dich nicht versengen."
   },
   {
-    "ref": "Isaiah 53:5",
+    "range": {
+      "book": "ISA",
+      "chapter": 53,
+      "start": 5,
+      "end": 5
+    },
+    "lutherRange": {
+      "book": "ISA",
+      "chapter": 53,
+      "start": 5,
+      "end": 5
+    },
     "kjv": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
-    "web": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
+    "web": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.",
+    "luther": "Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf daß wir Frieden hätten, und durch seine Wunden sind wir geheilt."
   },
   {
-    "ref": "Jeremiah 29:11",
+    "range": {
+      "book": "JER",
+      "chapter": 29,
+      "start": 11,
+      "end": 11
+    },
+    "lutherRange": {
+      "book": "JER",
+      "chapter": 29,
+      "start": 11,
+      "end": 11
+    },
     "kjv": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
-    "web": "For I know the thoughts that I think toward you, says Yahweh, thoughts of peace, and not of evil, to give you hope and a future."
+    "web": "For I know the thoughts that I think toward you, says Yahweh, thoughts of peace, and not of evil, to give you hope and a future.",
+    "luther": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet."
   },
   {
-    "ref": "Lamentations 3:22-23",
+    "range": {
+      "book": "LAM",
+      "chapter": 3,
+      "start": 22,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "LAM",
+      "chapter": 3,
+      "start": 22,
+      "end": 23
+    },
     "kjv": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
-    "web": "It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning. Great is your faithfulness."
+    "web": "It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning. Great is your faithfulness.",
+    "luther": "Die Güte des HERRN ist's, daß wir nicht gar aus sind; seine Barmherzigkeit hat noch kein Ende, sondern sie ist alle Morgen neu, und deine Treue ist groß."
   },
   {
-    "ref": "Micah 6:8",
+    "range": {
+      "book": "MIC",
+      "chapter": 6,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "MIC",
+      "chapter": 6,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
-    "web": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?"
+    "web": "He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+    "luther": "Es ist dir gesagt, Mensch, was gut ist und was der HERR von dir fordert, nämlich Gottes Wort halten und Liebe üben und demütig sein vor deinem Gott."
   },
   {
-    "ref": "Habakkuk 3:19",
+    "range": {
+      "book": "HAB",
+      "chapter": 3,
+      "start": 19,
+      "end": 19
+    },
+    "lutherRange": {
+      "book": "HAB",
+      "chapter": 3,
+      "start": 19,
+      "end": 19
+    },
     "kjv": "The LORD God is my strength, and he will make my feet like hinds' feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
-    "web": "Yahweh, the Lord, is my strength. He makes my feet like deer's feet, and enables me to go in high places. For the music director, on my stringed instruments."
+    "web": "Yahweh, the Lord, is my strength. He makes my feet like deer's feet, and enables me to go in high places. For the music director, on my stringed instruments.",
+    "luther": "Denn der HERR ist meine Kraft und wird meine Füße machen wie Hirschfüße und wird mich auf meine Höhen führen. Vorzusingen auf meinem Saitenspiel."
   },
   {
-    "ref": "Zephaniah 3:17",
+    "range": {
+      "book": "ZEP",
+      "chapter": 3,
+      "start": 17,
+      "end": 17
+    },
+    "lutherRange": {
+      "book": "ZEP",
+      "chapter": 3,
+      "start": 17,
+      "end": 17
+    },
     "kjv": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
-    "web": "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."
+    "web": "Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+    "luther": "denn der HERR, dein Gott, ist bei dir, ein starker Heiland; er wird sich über dich freuen und dir freundlich sein und vergeben und wird über dir mit Schall fröhlich sein."
   },
   {
-    "ref": "Matthew 5:14",
+    "range": {
+      "book": "MAT",
+      "chapter": 5,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 5,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "Ye are the light of the world. A city that is set on an hill cannot be hid.",
-    "web": "You are the light of the world. A city located on a hill can't be hidden."
+    "web": "You are the light of the world. A city located on a hill can't be hidden.",
+    "luther": "Ihr seid das Licht der Welt. Es kann die Stadt, die auf einem Berge liegt, nicht verborgen sein."
   },
   {
-    "ref": "Matthew 5:16",
+    "range": {
+      "book": "MAT",
+      "chapter": 5,
+      "start": 16,
+      "end": 16
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 5,
+      "start": 16,
+      "end": 16
+    },
     "kjv": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
-    "web": "Even so, let your light shine before men; that they may see your good works, and glorify your Father who is in heaven."
+    "web": "Even so, let your light shine before men; that they may see your good works, and glorify your Father who is in heaven.",
+    "luther": "Also laßt euer Licht leuchten vor den Leuten, daß sie eure guten Werke sehen und euren Vater im Himmel preisen."
   },
   {
-    "ref": "Matthew 6:33",
+    "range": {
+      "book": "MAT",
+      "chapter": 6,
+      "start": 33,
+      "end": 33
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 6,
+      "start": 33,
+      "end": 33
+    },
     "kjv": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
-    "web": "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well."
+    "web": "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well.",
+    "luther": "Trachtet am ersten nach dem Reich Gottes und nach seiner Gerechtigkeit, so wird euch solches alles zufallen."
   },
   {
-    "ref": "Matthew 6:34",
+    "range": {
+      "book": "MAT",
+      "chapter": 6,
+      "start": 34,
+      "end": 34
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 6,
+      "start": 34,
+      "end": 34
+    },
     "kjv": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.",
-    "web": "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient."
+    "web": "Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient.",
+    "luther": "Darum sorgt nicht für den andern Morgen; denn der morgende Tag wird für das Seine sorgen. Es ist genug, daß ein jeglicher Tag seine eigene Plage habe."
   },
   {
-    "ref": "Matthew 7:7",
+    "range": {
+      "book": "MAT",
+      "chapter": 7,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 7,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:",
-    "web": "Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you."
+    "web": "Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.",
+    "luther": "Bittet, so wird euch gegeben; suchet, so werdet ihr finden; klopfet an, so wird euch aufgetan."
   },
   {
-    "ref": "Matthew 11:28-30",
+    "range": {
+      "book": "MAT",
+      "chapter": 11,
+      "start": 28,
+      "end": 30
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 11,
+      "start": 28,
+      "end": 30
+    },
     "kjv": "Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.",
-    "web": "\"Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.\""
+    "web": "\"Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.\"",
+    "luther": "Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken. Nehmet auf euch mein Joch und lernet von mir; denn ich bin sanftmütig und von Herzen demütig; so werdet ihr Ruhe finden für eure Seelen. Denn mein Joch ist sanft, und meine Last ist leicht."
   },
   {
-    "ref": "Matthew 28:19-20",
+    "range": {
+      "book": "MAT",
+      "chapter": 28,
+      "start": 19,
+      "end": 20
+    },
+    "lutherRange": {
+      "book": "MAT",
+      "chapter": 28,
+      "start": 19,
+      "end": 20
+    },
     "kjv": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
-    "web": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age. Amen."
+    "web": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age. Amen.",
+    "luther": "Darum gehet hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des heiligen Geistes, und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der Welt Ende."
   },
   {
-    "ref": "Mark 10:27",
+    "range": {
+      "book": "MRK",
+      "chapter": 10,
+      "start": 27,
+      "end": 27
+    },
+    "lutherRange": {
+      "book": "MRK",
+      "chapter": 10,
+      "start": 27,
+      "end": 27
+    },
     "kjv": "And Jesus looking upon them saith, With men it is impossible, but not with God: for with God all things are possible.",
-    "web": "Jesus, looking at them, said, \"With men it is impossible, but not with God, for all things are possible with God.\""
+    "web": "Jesus, looking at them, said, \"With men it is impossible, but not with God, for all things are possible with God.\"",
+    "luther": "Jesus aber sah sie an und sprach: Bei den Menschen ist's unmöglich, aber nicht bei Gott; denn alle Dinge sind möglich bei Gott."
   },
   {
-    "ref": "Mark 12:30",
+    "range": {
+      "book": "MRK",
+      "chapter": 12,
+      "start": 30,
+      "end": 30
+    },
+    "lutherRange": {
+      "book": "MRK",
+      "chapter": 12,
+      "start": 30,
+      "end": 30
+    },
     "kjv": "And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength: this is the first commandment.",
-    "web": "you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength. This is the first commandment."
+    "web": "you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength. This is the first commandment.",
+    "luther": "und du sollst Gott, deinen HERRN, lieben von ganzem Herzen, von ganzer Seele, von ganzem Gemüte und von allen deinen Kräften.\" Das ist das vornehmste Gebot."
   },
   {
-    "ref": "Luke 1:37",
+    "range": {
+      "book": "LUK",
+      "chapter": 1,
+      "start": 37,
+      "end": 37
+    },
+    "lutherRange": {
+      "book": "LUK",
+      "chapter": 1,
+      "start": 37,
+      "end": 37
+    },
     "kjv": "For with God nothing shall be impossible.",
-    "web": "For nothing spoken by God is impossible."
+    "web": "For nothing spoken by God is impossible.",
+    "luther": "Denn bei Gott ist kein Ding unmöglich."
   },
   {
-    "ref": "Luke 2:10-11",
+    "range": {
+      "book": "LUK",
+      "chapter": 2,
+      "start": 10,
+      "end": 11
+    },
+    "lutherRange": {
+      "book": "LUK",
+      "chapter": 2,
+      "start": 10,
+      "end": 11
+    },
     "kjv": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
-    "web": "The angel said to them, Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord."
+    "web": "The angel said to them, Don't be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David's city, a Savior, who is Christ the Lord.",
+    "luther": "Und der Engel sprach zu ihnen: Fürchtet euch nicht! siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird; denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids."
   },
   {
-    "ref": "Luke 6:31",
+    "range": {
+      "book": "LUK",
+      "chapter": 6,
+      "start": 31,
+      "end": 31
+    },
+    "lutherRange": {
+      "book": "LUK",
+      "chapter": 6,
+      "start": 31,
+      "end": 31
+    },
     "kjv": "And as ye would that men should do to you, do ye also to them likewise.",
-    "web": "As you would like people to do to you, do exactly so to them."
+    "web": "As you would like people to do to you, do exactly so to them.",
+    "luther": "Und wie ihr wollt, daß euch die Leute tun sollen, also tut ihnen gleich auch ihr."
   },
   {
-    "ref": "John 1:1",
+    "range": {
+      "book": "JHN",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 1,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "In the beginning was the Word, and the Word was with God, and the Word was God.",
-    "web": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    "web": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+    "luther": "Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort."
   },
   {
-    "ref": "John 1:14",
+    "range": {
+      "book": "JHN",
+      "chapter": 1,
+      "start": 14,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 1,
+      "start": 14,
+      "end": 14
+    },
     "kjv": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
-    "web": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth."
+    "web": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth.",
+    "luther": "Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom Vater, voller Gnade und Wahrheit."
   },
   {
-    "ref": "John 3:16",
+    "range": {
+      "book": "JHN",
+      "chapter": 3,
+      "start": 16,
+      "end": 16
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 3,
+      "start": 16,
+      "end": 16
+    },
     "kjv": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
-    "web": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life."
+    "web": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.",
+    "luther": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben."
   },
   {
-    "ref": "John 8:12",
+    "range": {
+      "book": "JHN",
+      "chapter": 8,
+      "start": 12,
+      "end": 12
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 8,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
-    "web": "Again, therefore, Jesus spoke to them, saying, \"I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.\""
+    "web": "Again, therefore, Jesus spoke to them, saying, \"I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.\"",
+    "luther": "Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt; wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wird das Licht des Lebens haben."
   },
   {
-    "ref": "John 11:25",
+    "range": {
+      "book": "JHN",
+      "chapter": 11,
+      "start": 25,
+      "end": 25
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 11,
+      "start": 25,
+      "end": 25
+    },
     "kjv": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
-    "web": "Jesus said to her, I am the resurrection and the life. He who believes in me will still live, even if he dies."
+    "web": "Jesus said to her, I am the resurrection and the life. He who believes in me will still live, even if he dies.",
+    "luther": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe;"
   },
   {
-    "ref": "John 13:34-35",
+    "range": {
+      "book": "JHN",
+      "chapter": 13,
+      "start": 34,
+      "end": 35
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 13,
+      "start": 34,
+      "end": 35
+    },
     "kjv": "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another. By this shall all men know that ye are my disciples, if ye have love one to another.",
-    "web": "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another. By this everyone will know that you are my disciples, if you have love for one another."
+    "web": "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another. By this everyone will know that you are my disciples, if you have love for one another.",
+    "luther": "Ein neu Gebot gebe ich euch, daß ihr euch untereinander liebet, wie ich euch geliebt habe, auf daß auch ihr einander liebhabet. Dabei wird jedermann erkennen, daß ihr meine Jünger seid, so ihr Liebe untereinander habt."
   },
   {
-    "ref": "John 14:6",
+    "range": {
+      "book": "JHN",
+      "chapter": 14,
+      "start": 6,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 14,
+      "start": 6,
+      "end": 6
+    },
     "kjv": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
-    "web": "Jesus said to him, I am the way, the truth, and the life. No one comes to the Father, except through me."
+    "web": "Jesus said to him, I am the way, the truth, and the life. No one comes to the Father, except through me.",
+    "luther": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich."
   },
   {
-    "ref": "John 14:27",
+    "range": {
+      "book": "JHN",
+      "chapter": 14,
+      "start": 27,
+      "end": 27
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 14,
+      "start": 27,
+      "end": 27
+    },
     "kjv": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
-    "web": "Peace I leave with you. My peace I give to you; not as the world gives, give I to you. Don't let your heart be troubled, neither let it be fearful."
+    "web": "Peace I leave with you. My peace I give to you; not as the world gives, give I to you. Don't let your heart be troubled, neither let it be fearful.",
+    "luther": "Den Frieden lasse ich euch, meinen Frieden gebe ich euch. Nicht gebe ich euch, wie die Welt gibt. Euer Herz erschrecke nicht und fürchte sich nicht."
   },
   {
-    "ref": "John 15:5",
+    "range": {
+      "book": "JHN",
+      "chapter": 15,
+      "start": 5,
+      "end": 5
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 15,
+      "start": 5,
+      "end": 5
+    },
     "kjv": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
-    "web": "I am the vine. You are the branches. He who remains in me, and I in him, the same bears much fruit, for apart from me you can do nothing."
+    "web": "I am the vine. You are the branches. He who remains in me, and I in him, the same bears much fruit, for apart from me you can do nothing.",
+    "luther": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viele Frucht, denn ohne mich könnt ihr nichts tun."
   },
   {
-    "ref": "John 15:13",
+    "range": {
+      "book": "JHN",
+      "chapter": 15,
+      "start": 13,
+      "end": 13
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 15,
+      "start": 13,
+      "end": 13
+    },
     "kjv": "Greater love hath no man than this, that a man lay down his life for his friends.",
-    "web": "Greater love has no one than this, that someone lay down his life for his friends."
+    "web": "Greater love has no one than this, that someone lay down his life for his friends.",
+    "luther": "Niemand hat größere Liebe denn die, daß er sein Leben läßt für seine Freunde."
   },
   {
-    "ref": "John 16:33",
+    "range": {
+      "book": "JHN",
+      "chapter": 16,
+      "start": 33,
+      "end": 33
+    },
+    "lutherRange": {
+      "book": "JHN",
+      "chapter": 16,
+      "start": 33,
+      "end": 33
+    },
     "kjv": "These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.",
-    "web": "I have told you these things, that in me you may have peace. In the world you have oppression; but cheer up! I have overcome the world."
+    "web": "I have told you these things, that in me you may have peace. In the world you have oppression; but cheer up! I have overcome the world.",
+    "luther": "Solches habe ich mit euch geredet, daß ihr in mir Frieden habet. In der Welt habt ihr Angst; aber seid getrost, ich habe die Welt überwunden."
   },
   {
-    "ref": "Acts 1:8",
+    "range": {
+      "book": "ACT",
+      "chapter": 1,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "ACT",
+      "chapter": 1,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.",
-    "web": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth."
+    "web": "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.",
+    "luther": "sondern ihr werdet die Kraft des Heiligen Geistes empfangen, welcher auf euch kommen wird, und werdet meine Zeugen sein zu Jerusalem und in ganz Judäa und Samarien und bis an das Ende der Erde."
   },
   {
-    "ref": "Romans 3:23",
+    "range": {
+      "book": "ROM",
+      "chapter": 3,
+      "start": 23,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 3,
+      "start": 23,
+      "end": 23
+    },
     "kjv": "For all have sinned, and come short of the glory of God;",
-    "web": "for all have sinned, and fall short of the glory of God;"
+    "web": "for all have sinned, and fall short of the glory of God;",
+    "luther": "Denn es ist hier kein Unterschied: sie sind allzumal Sünder und mangeln des Ruhmes, den sie bei Gott haben sollten,"
   },
   {
-    "ref": "Romans 5:8",
+    "range": {
+      "book": "ROM",
+      "chapter": 5,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 5,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.",
-    "web": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
+    "web": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+    "luther": "Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren."
   },
   {
-    "ref": "Romans 6:23",
+    "range": {
+      "book": "ROM",
+      "chapter": 6,
+      "start": 23,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 6,
+      "start": 23,
+      "end": 23
+    },
     "kjv": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
-    "web": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+    "web": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+    "luther": "Denn der Tod ist der Sünde Sold; aber die Gabe Gottes ist das ewige Leben in Christo Jesu, unserm HERRN."
   },
   {
-    "ref": "Romans 8:1",
+    "range": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
-    "web": "There is therefore now no condemnation to those who are in Christ Jesus, who don't walk according to the flesh, but according to the Spirit."
+    "web": "There is therefore now no condemnation to those who are in Christ Jesus, who don't walk according to the flesh, but according to the Spirit.",
+    "luther": "So ist nun nichts Verdammliches an denen, die in Christo Jesu sind, die nicht nach dem Fleisch wandeln, sondern nach dem Geist."
   },
   {
-    "ref": "Romans 8:28",
+    "range": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 28,
+      "end": 28
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 28,
+      "end": 28
+    },
     "kjv": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
-    "web": "We know that all things work together for good for those who love God, to those who are called according to his purpose."
+    "web": "We know that all things work together for good for those who love God, to those who are called according to his purpose.",
+    "luther": "Wir wissen aber, daß denen, die Gott lieben, alle Dinge zum Besten dienen, denen, die nach dem Vorsatz berufen sind."
   },
   {
-    "ref": "Romans 8:38-39",
+    "range": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 38,
+      "end": 39
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 8,
+      "start": 38,
+      "end": 39
+    },
     "kjv": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.",
-    "web": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing, will be able to separate us from God's love, which is in Christ Jesus our Lord."
+    "web": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing, will be able to separate us from God's love, which is in Christ Jesus our Lord.",
+    "luther": "Denn ich bin gewiß, daß weder Tod noch Leben, weder Engel noch Fürstentümer noch Gewalten, weder Gegenwärtiges noch Zukünftiges, weder Hohes noch Tiefes noch keine andere Kreatur mag uns scheiden von der Liebe Gottes, die in Christo Jesu ist, unserm HERRN."
   },
   {
-    "ref": "Romans 12:2",
+    "range": {
+      "book": "ROM",
+      "chapter": 12,
+      "start": 2,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 12,
+      "start": 2,
+      "end": 2
+    },
     "kjv": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.",
-    "web": "Don't be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God."
+    "web": "Don't be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.",
+    "luther": "Und stellet euch nicht dieser Welt gleich, sondern verändert euch durch die Erneuerung eures Sinnes, auf daß ihr prüfen möget, welches da sei der gute, wohlgefällige und vollkommene Gotteswille."
   },
   {
-    "ref": "Romans 12:12",
+    "range": {
+      "book": "ROM",
+      "chapter": 12,
+      "start": 12,
+      "end": 12
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 12,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
-    "web": "rejoicing in hope; enduring in troubles; continuing steadfastly in prayer;"
+    "web": "rejoicing in hope; enduring in troubles; continuing steadfastly in prayer;",
+    "luther": "Seid fröhlich in Hoffnung, geduldig in Trübsal, haltet an am Gebet."
   },
   {
-    "ref": "Romans 15:13",
+    "range": {
+      "book": "ROM",
+      "chapter": 15,
+      "start": 13,
+      "end": 13
+    },
+    "lutherRange": {
+      "book": "ROM",
+      "chapter": 15,
+      "start": 13,
+      "end": 13
+    },
     "kjv": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
-    "web": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit."
+    "web": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit.",
+    "luther": "Der Gott aber der Hoffnung erfülle euch mit aller Freude und Frieden im Glauben, daß ihr völlige Hoffnung habet durch die Kraft des heiligen Geistes."
   },
   {
-    "ref": "1 Corinthians 10:13",
+    "range": {
+      "book": "1CO",
+      "chapter": 10,
+      "start": 13,
+      "end": 13
+    },
+    "lutherRange": {
+      "book": "1CO",
+      "chapter": 10,
+      "start": 13,
+      "end": 13
+    },
     "kjv": "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.",
-    "web": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it."
+    "web": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+    "luther": "Es hat euch noch keine denn menschliche Versuchung betreten; aber Gott ist getreu, der euch nicht läßt versuchen über euer Vermögen, sondern macht, daß die Versuchung so ein Ende gewinne, daß ihr's könnet ertragen."
   },
   {
-    "ref": "1 Corinthians 13:4-7",
+    "range": {
+      "book": "1CO",
+      "chapter": 13,
+      "start": 4,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "1CO",
+      "chapter": 13,
+      "start": 4,
+      "end": 7
+    },
     "kjv": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth in the truth; Beareth all things, believeth all things, hopeth all things, endureth all things.",
-    "web": "Love is patient and is kind; love doesn't envy. Love doesn't brag, is not proud, doesn't behave itself inappropriately, doesn't seek its own way, is not provoked, takes no account of evil; doesn't rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, endures all things."
+    "web": "Love is patient and is kind; love doesn't envy. Love doesn't brag, is not proud, doesn't behave itself inappropriately, doesn't seek its own way, is not provoked, takes no account of evil; doesn't rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, endures all things.",
+    "luther": "Die Liebe ist langmütig und freundlich, die Liebe eifert nicht, die Liebe treibt nicht Mutwillen, sie blähet sich nicht, sie stellet sich nicht ungebärdig, sie suchet nicht das Ihre, sie läßt sich nicht erbittern, sie rechnet das Böse nicht zu, sie freut sich nicht der Ungerechtigkeit, sie freut sich aber der Wahrheit; sie verträgt alles, sie glaubet alles, sie hoffet alles, sie duldet alles."
   },
   {
-    "ref": "1 Corinthians 13:13",
+    "range": {
+      "book": "1CO",
+      "chapter": 13,
+      "start": 13,
+      "end": 13
+    },
+    "lutherRange": {
+      "book": "1CO",
+      "chapter": 13,
+      "start": 13,
+      "end": 13
+    },
     "kjv": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
-    "web": "But now faith, hope, and love remain - these three. The greatest of these is love."
+    "web": "But now faith, hope, and love remain - these three. The greatest of these is love.",
+    "luther": "Nun aber bleibt Glaube, Hoffnung, Liebe, diese drei; aber die Liebe ist die größte unter ihnen."
   },
   {
-    "ref": "1 Corinthians 16:13-14",
+    "range": {
+      "book": "1CO",
+      "chapter": 16,
+      "start": 13,
+      "end": 14
+    },
+    "lutherRange": {
+      "book": "1CO",
+      "chapter": 16,
+      "start": 13,
+      "end": 14
+    },
     "kjv": "Watch ye, stand fast in the faith, quit you like men, be strong. Let all your things be done with charity.",
-    "web": "Watch! Stand firm in the faith! Be courageous! Be strong! Let all that you do be done in love."
+    "web": "Watch! Stand firm in the faith! Be courageous! Be strong! Let all that you do be done in love.",
+    "luther": "Wachet, stehet im Glauben, seid männlich und seid stark! Alle eure Dinge lasset in der Liebe geschehen!"
   },
   {
-    "ref": "2 Corinthians 4:18",
+    "range": {
+      "book": "2CO",
+      "chapter": 4,
+      "start": 18,
+      "end": 18
+    },
+    "lutherRange": {
+      "book": "2CO",
+      "chapter": 4,
+      "start": 18,
+      "end": 18
+    },
     "kjv": "While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.",
-    "web": "while we don't look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal."
+    "web": "while we don't look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal.",
+    "luther": "uns, die wir nicht sehen auf das Sichtbare, sondern auf das Unsichtbare. Denn was sichtbar ist, das ist zeitlich; was aber unsichtbar ist, das ist ewig."
   },
   {
-    "ref": "2 Corinthians 5:7",
+    "range": {
+      "book": "2CO",
+      "chapter": 5,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "2CO",
+      "chapter": 5,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "(For we walk by faith, not by sight:)",
-    "web": "for we walk by faith, not by sight."
+    "web": "for we walk by faith, not by sight.",
+    "luther": "denn wir wandeln im Glauben, und nicht im Schauen."
   },
   {
-    "ref": "2 Corinthians 5:17",
+    "range": {
+      "book": "2CO",
+      "chapter": 5,
+      "start": 17,
+      "end": 17
+    },
+    "lutherRange": {
+      "book": "2CO",
+      "chapter": 5,
+      "start": 17,
+      "end": 17
+    },
     "kjv": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
-    "web": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new."
+    "web": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+    "luther": "Darum, ist jemand in Christo, so ist er eine neue Kreatur; das Alte ist vergangen, siehe, es ist alles neu geworden!"
   },
   {
-    "ref": "2 Corinthians 12:9",
+    "range": {
+      "book": "2CO",
+      "chapter": 12,
+      "start": 9,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "2CO",
+      "chapter": 12,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
-    "web": "He has said to me, \"My grace is sufficient for you, for my power is made perfect in weakness.\" Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me."
+    "web": "He has said to me, \"My grace is sufficient for you, for my power is made perfect in weakness.\" Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+    "luther": "Und er hat zu mir gesagt: Laß dir an meiner Gnade genügen; denn meine Kraft ist in den Schwachen mächtig. Darum will ich mich am allerliebsten rühmen meiner Schwachheit, auf daß die Kraft Christi bei mir wohne."
   },
   {
-    "ref": "Galatians 2:20",
+    "range": {
+      "book": "GAL",
+      "chapter": 2,
+      "start": 20,
+      "end": 20
+    },
+    "lutherRange": {
+      "book": "GAL",
+      "chapter": 2,
+      "start": 20,
+      "end": 20
+    },
     "kjv": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
-    "web": "I have been crucified with Christ, and it is no longer I that live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me."
+    "web": "I have been crucified with Christ, and it is no longer I that live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me, and gave himself up for me.",
+    "luther": "Ich lebe aber; doch nun nicht ich, sondern Christus lebt in mir. Denn was ich jetzt lebe im Fleisch, das lebe ich in dem Glauben des Sohnes Gottes, der mich geliebt hat und sich selbst für mich dargegeben."
   },
   {
-    "ref": "Galatians 5:22-23",
+    "range": {
+      "book": "GAL",
+      "chapter": 5,
+      "start": 22,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "GAL",
+      "chapter": 5,
+      "start": 22,
+      "end": 23
+    },
     "kjv": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law.",
-    "web": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law."
+    "web": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.",
+    "luther": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit. Wider solche ist das Gesetz nicht."
   },
   {
-    "ref": "Galatians 6:9",
+    "range": {
+      "book": "GAL",
+      "chapter": 6,
+      "start": 9,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "GAL",
+      "chapter": 6,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
-    "web": "Let us not be weary in doing good, for we will reap in due season, if we don't give up."
+    "web": "Let us not be weary in doing good, for we will reap in due season, if we don't give up.",
+    "luther": "Lasset uns aber Gutes tun und nicht müde werden; denn zu seiner Zeit werden wir auch ernten ohne Aufhören."
   },
   {
-    "ref": "Ephesians 2:8-9",
+    "range": {
+      "book": "EPH",
+      "chapter": 2,
+      "start": 8,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "EPH",
+      "chapter": 2,
+      "start": 8,
+      "end": 9
+    },
     "kjv": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast.",
-    "web": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast."
+    "web": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.",
+    "luther": "Denn aus Gnade seid ihr selig geworden durch den Glauben, und das nicht aus euch: Gottes Gabe ist es, nicht aus den Werken, auf daß sich nicht jemand rühme."
   },
   {
-    "ref": "Ephesians 2:10",
+    "range": {
+      "book": "EPH",
+      "chapter": 2,
+      "start": 10,
+      "end": 10
+    },
+    "lutherRange": {
+      "book": "EPH",
+      "chapter": 2,
+      "start": 10,
+      "end": 10
+    },
     "kjv": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.",
-    "web": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them."
+    "web": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+    "luther": "Denn wir sind sein Werk, geschaffen in Christo Jesu zu guten Werken, zu welchen Gott uns zuvor bereitet hat, daß wir darin wandeln sollen."
   },
   {
-    "ref": "Ephesians 4:32",
+    "range": {
+      "book": "EPH",
+      "chapter": 4,
+      "start": 32,
+      "end": 32
+    },
+    "lutherRange": {
+      "book": "EPH",
+      "chapter": 4,
+      "start": 32,
+      "end": 32
+    },
     "kjv": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
-    "web": "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you."
+    "web": "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.",
+    "luther": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie Gott euch auch vergeben hat in Christo."
   },
   {
-    "ref": "Ephesians 6:10-11",
+    "range": {
+      "book": "EPH",
+      "chapter": 6,
+      "start": 10,
+      "end": 11
+    },
+    "lutherRange": {
+      "book": "EPH",
+      "chapter": 6,
+      "start": 10,
+      "end": 11
+    },
     "kjv": "Finally, my brethren, be strong in the Lord, and in the power of his might. Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.",
-    "web": "Finally, be strong in the Lord, and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the wiles of the devil."
+    "web": "Finally, be strong in the Lord, and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the wiles of the devil.",
+    "luther": "Zuletzt, meine Brüder, seid stark in dem HERRN und in der Macht seiner Stärke. Ziehet an den Harnisch Gottes, daß ihr bestehen könnet gegen die listigen Anläufe des Teufels."
   },
   {
-    "ref": "Philippians 1:6",
+    "range": {
+      "book": "PHP",
+      "chapter": 1,
+      "start": 6,
+      "end": 6
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 1,
+      "start": 6,
+      "end": 6
+    },
     "kjv": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
-    "web": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ."
+    "web": "being confident of this very thing, that he who began a good work in you will complete it until the day of Jesus Christ.",
+    "luther": "und bin desselben in guter Zuversicht, daß, der in euch angefangen hat das gute Werk, der wird's auch vollführen bis an den Tag Jesu Christi."
   },
   {
-    "ref": "Philippians 4:4",
+    "range": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 4,
+      "end": 4
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "Rejoice in the Lord alway: and again I say, Rejoice.",
-    "web": "Rejoice in the Lord always! Again I will say, \"Rejoice!\""
+    "web": "Rejoice in the Lord always! Again I will say, \"Rejoice!\"",
+    "luther": "Freuet euch in dem HERRN allewege! Und abermals sage ich: Freuet euch!"
   },
   {
-    "ref": "Philippians 4:6-7",
+    "range": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 6,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 6,
+      "end": 7
+    },
     "kjv": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
-    "web": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus."
+    "web": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+    "luther": "Sorget nichts! sondern in allen Dingen lasset eure Bitten im Gebet und Flehen mit Danksagung vor Gott kund werden. Und der Friede Gottes, welcher höher ist denn alle Vernunft, bewahre eure Herzen und Sinne in Christo Jesu!"
   },
   {
-    "ref": "Philippians 4:8",
+    "range": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things.",
-    "web": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report; if there is any virtue, and if there is any praise, think about these things."
+    "web": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report; if there is any virtue, and if there is any praise, think about these things.",
+    "luther": "Weiter, liebe Brüder, was wahrhaftig ist, was ehrbar, was gerecht, was keusch, was lieblich, was wohllautet, ist etwa eine Tugend, ist etwa ein Lob, dem denket nach!"
   },
   {
-    "ref": "Philippians 4:13",
+    "range": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 13,
+      "end": 13
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 13,
+      "end": 13
+    },
     "kjv": "I can do all things through Christ which strengtheneth me.",
-    "web": "I can do all things through Christ, who strengthens me."
+    "web": "I can do all things through Christ, who strengthens me.",
+    "luther": "Ich vermag alles durch den, der mich mächtig macht, Christus."
   },
   {
-    "ref": "Philippians 4:19",
+    "range": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 19,
+      "end": 19
+    },
+    "lutherRange": {
+      "book": "PHP",
+      "chapter": 4,
+      "start": 19,
+      "end": 19
+    },
     "kjv": "But my God shall supply all your need according to his riches in glory by Christ Jesus.",
-    "web": "My God will supply every need of yours according to his riches in glory in Christ Jesus."
+    "web": "My God will supply every need of yours according to his riches in glory in Christ Jesus.",
+    "luther": "Mein Gott aber fülle aus alle eure Notdurft nach seinem Reichtum in der Herrlichkeit in Christo Jesu."
   },
   {
-    "ref": "Colossians 3:23",
+    "range": {
+      "book": "COL",
+      "chapter": 3,
+      "start": 23,
+      "end": 23
+    },
+    "lutherRange": {
+      "book": "COL",
+      "chapter": 3,
+      "start": 23,
+      "end": 23
+    },
     "kjv": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
-    "web": "And whatever you do, work heartily, as for the Lord, and not for men,"
+    "web": "And whatever you do, work heartily, as for the Lord, and not for men,",
+    "luther": "Alles, was ihr tut, das tut von Herzen als dem HERRN und nicht den Menschen,"
   },
   {
-    "ref": "1 Thessalonians 5:16-18",
+    "range": {
+      "book": "1TH",
+      "chapter": 5,
+      "start": 16,
+      "end": 18
+    },
+    "lutherRange": {
+      "book": "1TH",
+      "chapter": 5,
+      "start": 16,
+      "end": 18
+    },
     "kjv": "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
-    "web": "Rejoice always. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you."
+    "web": "Rejoice always. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+    "luther": "Seid allezeit fröhlich, betet ohne Unterlaß, seid dankbar in allen Dingen; denn das ist der Wille Gottes in Christo Jesu an euch."
   },
   {
-    "ref": "2 Timothy 1:7",
+    "range": {
+      "book": "2TI",
+      "chapter": 1,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "2TI",
+      "chapter": 1,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
-    "web": "For God didn't give us a spirit of fear, but of power, love, and self-control."
+    "web": "For God didn't give us a spirit of fear, but of power, love, and self-control.",
+    "luther": "Denn Gott hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Zucht."
   },
   {
-    "ref": "2 Timothy 3:16-17",
+    "range": {
+      "book": "2TI",
+      "chapter": 3,
+      "start": 16,
+      "end": 17
+    },
+    "lutherRange": {
+      "book": "2TI",
+      "chapter": 3,
+      "start": 16,
+      "end": 17
+    },
     "kjv": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: That the man of God may be perfect, throughly furnished unto all good works.",
-    "web": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness, that the man of God may be complete, thoroughly equipped for every good work."
+    "web": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness, that the man of God may be complete, thoroughly equipped for every good work.",
+    "luther": "Denn alle Schrift, von Gott eingegeben, ist nütze zur Lehre, zur Strafe, zur Besserung, zur Züchtigung in der Gerechtigkeit, daß ein Mensch Gottes sei vollkommen, zu allem guten Werk geschickt."
   },
   {
-    "ref": "Hebrews 4:12",
+    "range": {
+      "book": "HEB",
+      "chapter": 4,
+      "start": 12,
+      "end": 12
+    },
+    "lutherRange": {
+      "book": "HEB",
+      "chapter": 4,
+      "start": 12,
+      "end": 12
+    },
     "kjv": "For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.",
-    "web": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart."
+    "web": "For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.",
+    "luther": "Denn das Wort Gottes ist lebendig und kräftig und schärfer denn kein zweischneidig Schwert, und dringt durch, bis daß es scheidet Seele und Geist, auch Mark und Bein, und ist ein Richter der Gedanken und Sinne des Herzens."
   },
   {
-    "ref": "Hebrews 11:1",
+    "range": {
+      "book": "HEB",
+      "chapter": 11,
+      "start": 1,
+      "end": 1
+    },
+    "lutherRange": {
+      "book": "HEB",
+      "chapter": 11,
+      "start": 1,
+      "end": 1
+    },
     "kjv": "Now faith is the substance of things hoped for, the evidence of things not seen.",
-    "web": "Now faith is assurance of things hoped for, proof of things not seen."
+    "web": "Now faith is assurance of things hoped for, proof of things not seen.",
+    "luther": "Es ist aber der Glaube eine gewisse Zuversicht des, das man hofft, und ein Nichtzweifeln an dem, das man nicht sieht."
   },
   {
-    "ref": "Hebrews 12:1-2",
+    "range": {
+      "book": "HEB",
+      "chapter": 12,
+      "start": 1,
+      "end": 2
+    },
+    "lutherRange": {
+      "book": "HEB",
+      "chapter": 12,
+      "start": 1,
+      "end": 2
+    },
     "kjv": "Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
-    "web": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God."
+    "web": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
+    "luther": "Darum wir auch, dieweil wir eine solche Wolke von Zeugen um uns haben, lasset uns ablegen die Sünde, so uns immer anklebt und träge macht, und lasset uns laufen durch Geduld in dem Kampf, der uns verordnet ist. und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes."
   },
   {
-    "ref": "Hebrews 13:8",
+    "range": {
+      "book": "HEB",
+      "chapter": 13,
+      "start": 8,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "HEB",
+      "chapter": 13,
+      "start": 8,
+      "end": 8
+    },
     "kjv": "Jesus Christ the same yesterday, and to day, and for ever.",
-    "web": "Jesus Christ is the same yesterday, today, and forever."
+    "web": "Jesus Christ is the same yesterday, today, and forever.",
+    "luther": "Jesus Christus gestern und heute und derselbe auch in Ewigkeit."
   },
   {
-    "ref": "James 1:2-3",
+    "range": {
+      "book": "JAS",
+      "chapter": 1,
+      "start": 2,
+      "end": 3
+    },
+    "lutherRange": {
+      "book": "JAS",
+      "chapter": 1,
+      "start": 2,
+      "end": 3
+    },
     "kjv": "My brethren, count it all joy when ye fall into divers temptations; Knowing this, that the trying of your faith worketh patience.",
-    "web": "Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance."
+    "web": "Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance.",
+    "luther": "Meine lieben Brüder, achtet es für eitel Freude, wenn ihr in mancherlei Anfechtungen fallet, und wisset, daß euer Glaube, wenn er rechtschaffen ist, Geduld wirkt."
   },
   {
-    "ref": "James 1:5",
+    "range": {
+      "book": "JAS",
+      "chapter": 1,
+      "start": 5,
+      "end": 5
+    },
+    "lutherRange": {
+      "book": "JAS",
+      "chapter": 1,
+      "start": 5,
+      "end": 5
+    },
     "kjv": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
-    "web": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him."
+    "web": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him.",
+    "luther": "So aber jemand unter euch Weisheit mangelt, der bitte Gott, der da gibt einfältig jedermann und rücket's niemand auf, so wird sie ihm gegeben werden."
   },
   {
-    "ref": "James 4:7",
+    "range": {
+      "book": "JAS",
+      "chapter": 4,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "JAS",
+      "chapter": 4,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "Submit yourselves therefore to God. Resist the devil, and he will flee from you.",
-    "web": "Be subject therefore to God. Resist the devil, and he will flee from you."
+    "web": "Be subject therefore to God. Resist the devil, and he will flee from you.",
+    "luther": "So seid nun Gott untertänig. Widerstehet dem Teufel, so flieht er von euch;"
   },
   {
-    "ref": "1 Peter 5:7",
+    "range": {
+      "book": "1PE",
+      "chapter": 5,
+      "start": 7,
+      "end": 7
+    },
+    "lutherRange": {
+      "book": "1PE",
+      "chapter": 5,
+      "start": 7,
+      "end": 7
+    },
     "kjv": "Casting all your care upon him; for he careth for you.",
-    "web": "casting all your worries on him, because he cares for you."
+    "web": "casting all your worries on him, because he cares for you.",
+    "luther": "Alle Sorge werfet auf ihn; denn er sorgt für euch."
   },
   {
-    "ref": "1 John 1:9",
+    "range": {
+      "book": "1JN",
+      "chapter": 1,
+      "start": 9,
+      "end": 9
+    },
+    "lutherRange": {
+      "book": "1JN",
+      "chapter": 1,
+      "start": 9,
+      "end": 9
+    },
     "kjv": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
-    "web": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+    "web": "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.",
+    "luther": "So wir aber unsre Sünden bekennen, so ist er treu und gerecht, daß er uns die Sünden vergibt und reinigt uns von aller Untugend."
   },
   {
-    "ref": "1 John 4:4",
+    "range": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 4,
+      "end": 4
+    },
+    "lutherRange": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.",
-    "web": "You are of God, little children, and have overcome them; because greater is he who is in you than he who is in the world."
+    "web": "You are of God, little children, and have overcome them; because greater is he who is in you than he who is in the world.",
+    "luther": "Kindlein, ihr seid von Gott und habt jene überwunden; denn der in euch ist, ist größer, als der in der Welt ist."
   },
   {
-    "ref": "1 John 4:7-8",
+    "range": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 7,
+      "end": 8
+    },
+    "lutherRange": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 7,
+      "end": 8
+    },
     "kjv": "Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God. He that loveth not knoweth not God; for God is love.",
-    "web": "Beloved, let us love one another, for love is of God; and everyone who loves has been born of God, and knows God. He who doesn't love doesn't know God, for God is love."
+    "web": "Beloved, let us love one another, for love is of God; and everyone who loves has been born of God, and knows God. He who doesn't love doesn't know God, for God is love.",
+    "luther": "Ihr Lieben, lasset uns untereinander liebhaben; denn die Liebe ist von Gott, und wer liebhat, der ist von Gott geboren und kennt Gott. Wer nicht liebhat, der kennt Gott nicht; denn Gott ist Liebe."
   },
   {
-    "ref": "1 John 4:19",
+    "range": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 19,
+      "end": 19
+    },
+    "lutherRange": {
+      "book": "1JN",
+      "chapter": 4,
+      "start": 19,
+      "end": 19
+    },
     "kjv": "We love him, because he first loved us.",
-    "web": "We love him, because he first loved us."
+    "web": "We love him, because he first loved us.",
+    "luther": "Lasset uns ihn lieben; denn er hat uns zuerst geliebt."
   },
   {
-    "ref": "Revelation 3:20",
+    "range": {
+      "book": "REV",
+      "chapter": 3,
+      "start": 20,
+      "end": 20
+    },
+    "lutherRange": {
+      "book": "REV",
+      "chapter": 3,
+      "start": 20,
+      "end": 20
+    },
     "kjv": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.",
-    "web": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him, and will dine with him, and he with me."
+    "web": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him, and will dine with him, and he with me.",
+    "luther": "Siehe, ich stehe vor der Tür und klopfe an. So jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich eingehen und das Abendmahl mit ihm halten und er mit mir."
   },
   {
-    "ref": "Revelation 21:4",
+    "range": {
+      "book": "REV",
+      "chapter": 21,
+      "start": 4,
+      "end": 4
+    },
+    "lutherRange": {
+      "book": "REV",
+      "chapter": 21,
+      "start": 4,
+      "end": 4
+    },
     "kjv": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
-    "web": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away."
+    "web": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.",
+    "luther": "und Gott wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz wird mehr sein; denn das Erste ist vergangen."
   }
 ]

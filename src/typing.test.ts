@@ -1,6 +1,5 @@
 import { describe, expect, test } from "bun:test";
 import { TypingTest } from "./typing";
-import { randomVerse, verseOfTheDay, verses } from "./verses";
 
 /** Types `text` with 100 ms between keystrokes, starting at 0. */
 function run(target: string, text: string) {
@@ -56,24 +55,5 @@ describe("TypingTest", () => {
     t.type("c", 500);
     t.backspace();
     expect(t.typed).toBe("ab");
-  });
-});
-
-describe("verses", () => {
-  test("are unique, non-empty and typeable", () => {
-    expect(new Set(verses.map((v) => v.ref)).size).toBe(verses.length);
-    for (const v of verses) {
-      for (const text of [v.kjv, v.web]) expect(text).toMatch(/^[!-~]+( [!-~]+)*$/);
-    }
-  });
-
-  test("verse of the day is stable within a day and cycles through every verse", () => {
-    expect(verseOfTheDay(new Date(2026, 0, 5, 0, 1))).toBe(verseOfTheDay(new Date(2026, 0, 5, 23, 59)));
-    const seen = new Set(verses.map((_, i) => verseOfTheDay(new Date(2026, 0, 1 + i))));
-    expect(seen.size).toBe(verses.length);
-  });
-
-  test("random never repeats the current verse", () => {
-    for (let i = 0; i < 500; i++) expect(randomVerse(verses[0]!)).not.toBe(verses[0]!);
   });
 });

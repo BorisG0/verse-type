@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "bun server.ts",
     "test": "bun test",
-    "build": "rm -rf dist && bun build ./index.html --outdir dist --minify",
-    "verses": "bun scripts/fetch-verses.ts"
+    "build": "rm -rf dist && bun build ./index.html --outdir dist --minify && cp -r public/. dist",
+    "bible": "bun scripts/build-bible.ts"
   }
 }

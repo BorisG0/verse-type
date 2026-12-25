@@ -13,16 +13,19 @@
       <nav>
         <button id="daily">verse of the day</button>
         <button id="random">random</button>
+        <button id="read">read</button>
         <span class="divider"></span>
         <button data-translation="kjv" title="King James Version">KJV</button>
         <button data-translation="web" title="World English Bible">WEB</button>
+        <button data-translation="luther" title="Lutherbibel 1912">Luther</button>
       </nav>
     </header>
 
     <main>
+      <p id="notice" role="alert" hidden></p>
       <section id="test">
         <div class="meta">
-          <span id="reference"></span>
+          <button id="reference" title="Choose a book, chapter and verse"></button>
           <span id="live"></span>
         </div>
         <div id="verse"></div>
@@ -43,8 +46,14 @@
 
     <footer>
       <span id="restart-hint"><kbd>tab</kbd> restart</span>
-      <span><kbd>enter</kbd> next verse</span>
+      <span><kbd>enter</kbd> next</span>
+      <span><kbd>esc</kbd> books</span>
     </footer>
+
+    <dialog id="picker" aria-label="Choose a passage">
+      <input type="text" placeholder="John 3:16" aria-label="Book, chapter and verse" autocomplete="off" spellcheck="false" />
+      <div id="choices"></div>
+    </dialog>
     <script type="module" src="./src/main.ts"></script>
   </body>
 </html>
